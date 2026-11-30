@@ -1689,25 +1689,25 @@
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-11-30T23:11:12.903430+00:00",
+      "last_check": "2026-11-30T23:21:08.406285+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-11-30T23:11:12.903430+00:00",
+      "last_check": "2026-11-30T23:21:08.406285+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-11-30T23:11:12.903430+00:00",
+      "last_check": "2026-11-30T23:21:08.406285+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-11-30T23:11:12.903430+00:00",
+      "last_check": "2026-11-30T23:21:08.406285+00:00",
       "count": 204,
       "status": "ok"
     }
