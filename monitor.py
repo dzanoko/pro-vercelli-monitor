@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlsplit
 from pathlib import Path
-import json, re, io, datetime, os
+import json, re, io, datetime, os, subprocess, tempfile, time
 from pypdf import PdfReader
 
 SOURCES = {
@@ -84,6 +84,17 @@ def inspect(url,title):
         reader=PdfReader(io.BytesIO(r.content))
         body=" ".join(p.extract_text() or "" for p in reader.pages)
         if re.search(r"pro[\s.\-]*vercelli",title+" "+body,re.I): return "Pro Vercelli"
+        if any(len((p.extract_text() or "").strip()) < 40 for p in reader.pages):
+            with tempfile.TemporaryDirectory() as tmp:
+                src=Path(tmp)/"input.pdf"
+                src.write_bytes(r.content)
+                out=Path(tmp)/"ocr.pdf"
+                try:
+                    subprocess.run(["ocrmypdf","--skip-text","--output-type","pdf","--optimize","0","-l","ita","--jobs","2",str(src),str(out)],check=True,timeout=90,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+                    body=" ".join(p.extract_text() or "" for p in PdfReader(out).pages)
+                except (subprocess.SubprocessError,OSError):
+                    return "OCR da verificare"
+        if re.search(r"pro[\s.\-]*vercelli",title+" "+body,re.I): return "Pro Vercelli"
         return "nessun riferimento rilevato" if body.strip() else "PDF senza testo"
     except Exception:
         return "non verificato"
@@ -105,6 +116,11 @@ def main():
             data["sources"][name]={"initialized":True,"last_check":now,"count":len(links),"status":"ok"}
         except Exception as e:
             data["sources"].setdefault(name,{}).update(last_check=now,status=str(e))
+    # Recupero graduale dei documenti storici non leggibili, senza notifiche retroattive.
+    pending=[(u,d) for u,d in data["documents"].items() if d["relevance"] in ("PDF senza testo","OCR da verificare","non verificato") and d.get("ocr_attempts",0)<3]
+    for u,d in pending[:3]:
+        d["relevance"]=inspect(u,d["title"])
+        d["ocr_attempts"]=d.get("ocr_attempts",0)+1
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
