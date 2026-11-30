@@ -127,11 +127,28 @@ def main():
             if d.get("baseline") or d.get("notified"): continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
-                r=requests.post("https://ntfy.sh/"+topic,json=None,data=(d["source"]+" - "+d["title"]+"\n"+d["relevance"]+"\n"+u).encode("utf-8"),headers={"Title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","Priority":"high" if priority else "default"},timeout=15)
+                payload={"topic":topic,"title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d["relevance"]+"\n"+u,"click":u}
+                d["notification_attempts"]=d.get("notification_attempts",0)+1
+                r=requests.post("https://ntfy.sh",json=payload,timeout=15)
                 r.raise_for_status()
+                receipt=r.json()
+                if not receipt.get("id") or receipt.get("event")!="message":
+                    raise ValueError("Missing publication receipt")
+                d["notification_id"]=receipt["id"]
+                d["notification_time"]=receipt.get("time")
                 d["notified"]=True
-            except requests.RequestException:
-                print("Notifica non inviata; nuovo tentativo al prossimo controllo",flush=True)
+                d["notification_status"]="accepted"
+                try:
+                    check=requests.get("https://ntfy.sh/"+topic+"/json",params={"poll":1,"since":"10m"},timeout=15)
+                    check.raise_for_status()
+                    if any(json.loads(line).get("id")==receipt["id"] for line in check.text.splitlines() if line.strip()):
+                        d["notification_status"]="cache_confirmed"
+                except (requests.RequestException,ValueError):
+                    pass
+                print("Notification accepted:",receipt["id"],d["notification_status"],flush=True)
+            except (requests.RequestException,ValueError):
+                d["notification_status"]="retry_pending"
+                print("Notifica non confermata; nuovo tentativo al prossimo controllo",flush=True)
                 break
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2))
