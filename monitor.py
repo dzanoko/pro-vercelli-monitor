@@ -29,6 +29,40 @@ def discover(url):
         if urlsplit(u).path.lower().endswith(".pdf"):
             links[u]=title or urlsplit(u).path.rsplit("/",1)[-1]
     return links
+def discover_dynamic(url):
+    from playwright.sync_api import sync_playwright
+    links={}
+    with sync_playwright() as p:
+        browser=p.chromium.launch(headless=True)
+        page=browser.new_page()
+        page.goto(url,wait_until="domcontentloaded",timeout=45000)
+        page.wait_for_timeout(1500)
+        for label in ["Comunicati","Circolari","Giudice Sportivo","Coppa Italia","Primavera","Lega Pro","Diritti Radio TV","Regolamenti"]:
+            try:
+                page.get_by_role("heading",name=label,exact=True).first.click(timeout=2500)
+                page.wait_for_timeout(1800)
+                for a in page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText])"):
+                    if urlsplit(a[0]).path.lower().endswith(".pdf"):
+                        links[a[0]]=a[1].strip() or a[0].split("/")[-1]
+            except Exception:
+                continue
+        browser.close()
+    return links
+def discover_lnd(url):
+    r=fetch(url)
+    soup=BeautifulSoup(r.text,"html.parser")
+    links=discover(url)
+    for a in soup.select("a[href]"):
+        u=urljoin(r.url,a["href"])
+        title=" ".join(a.stripped_strings)
+        if urlsplit(u).netloc!=urlsplit(url).netloc: continue
+        if not re.search(r"\bcu[_. -]*\d+.*vercelli|comunicato.*(?:n[.° ]*\d+).*vercelli",title+" "+urlsplit(u).path,re.I): continue
+        try:
+            found=discover(u)
+            if found: links.update(found)
+        except requests.RequestException:
+            continue
+    return links
 def inspect(url,title):
     try:
         r=fetch(url)
@@ -45,7 +79,7 @@ def main():
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
         try:
-            links=discover(url)
+            links=discover_dynamic(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
