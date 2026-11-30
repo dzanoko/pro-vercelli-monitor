@@ -92,6 +92,9 @@ def main():
     data=json.loads(path.read_text()) if path.exists() else {"documents":{},"sources":{}}
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
+        if name == "Serie C":
+            data["sources"].setdefault(name,{}).update(status="sospeso su richiesta")
+            continue
         try:
             links=discover_dynamic(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
