@@ -1248,15 +1248,17 @@
       "source": "LND Vercelli",
       "title": "Circolare-13-LND",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
-      "relevance": "PDF senza testo",
-      "baseline": true
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true,
+      "ocr_attempts": 1
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-14-LND-1.pdf": {
       "source": "LND Vercelli",
       "title": "Circolare-14-LND",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
-      "relevance": "PDF senza testo",
-      "baseline": true
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true,
+      "ocr_attempts": 1
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-5-1.pdf": {
       "source": "LND Vercelli",
@@ -1325,8 +1327,9 @@
       "source": "LND Vercelli",
       "title": "CU-54-LND",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
-      "relevance": "PDF senza testo",
-      "baseline": true
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true,
+      "ocr_attempts": 1
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-57-LND-3.pdf": {
       "source": "LND Vercelli",
@@ -1665,25 +1668,25 @@
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-11-30T11:51:07.102626+00:00",
+      "last_check": "2026-11-30T12:01:36.520829+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-11-30T11:51:07.102626+00:00",
+      "last_check": "2026-11-30T12:01:36.520829+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-11-30T11:51:07.102626+00:00",
+      "last_check": "2026-11-30T12:01:36.520829+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-11-30T11:51:07.102626+00:00",
+      "last_check": "2026-11-30T12:01:36.520829+00:00",
       "count": 204,
       "status": "ok"
     }
