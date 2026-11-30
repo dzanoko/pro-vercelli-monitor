@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlsplit
 from pathlib import Path
-import json, re, io, datetime
+import json, re, io, datetime, os
 from pypdf import PdfReader
 
 SOURCES = {
@@ -105,6 +105,18 @@ def main():
             data["sources"][name]={"initialized":True,"last_check":now,"count":len(links),"status":"ok"}
         except Exception as e:
             data["sources"].setdefault(name,{}).update(last_check=now,status=str(e))
+    topic=os.environ.get("NTFY_TOPIC","").strip()
+    if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
+        for u,d in data["documents"].items():
+            if d.get("baseline") or d.get("notified"): continue
+            try:
+                priority=d["relevance"]=="Pro Vercelli"
+                r=requests.post("https://ntfy.sh/"+topic,json=None,data=(d["source"]+" - "+d["title"]+"\n"+d["relevance"]+"\n"+u).encode("utf-8"),headers={"Title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","Priority":"high" if priority else "default"},timeout=15)
+                r.raise_for_status()
+                d["notified"]=True
+            except requests.RequestException:
+                print("Notifica non inviata; nuovo tentativo al prossimo controllo",flush=True)
+                break
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2))
 if __name__=="__main__": main()
