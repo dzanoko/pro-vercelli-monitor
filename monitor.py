@@ -35,17 +35,22 @@ def discover_dynamic(url):
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
         page=browser.new_page()
-        page.goto(url,wait_until="domcontentloaded",timeout=45000)
-        page.wait_for_timeout(1500)
+        def harvest():
+            for u,t in page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText])"):
+                if urlsplit(u).path.lower().endswith(".pdf"):
+                    links[u]=t.strip() or u.split("/")[-1]
         for label in ["Comunicati","Circolari","Giudice Sportivo","Coppa Italia","Primavera","Lega Pro","Diritti Radio TV","Regolamenti"]:
             try:
-                page.get_by_role("heading",name=label,exact=True).first.click(timeout=2500)
-                page.wait_for_timeout(1800)
-                for a in page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText])"):
-                    if urlsplit(a[0]).path.lower().endswith(".pdf"):
-                        links[a[0]]=a[1].strip() or a[0].split("/")[-1]
-            except Exception:
-                continue
+                page.goto(url,wait_until="domcontentloaded",timeout=30000)
+                page.get_by_role("heading",name=label,exact=True).first.click(timeout=8000)
+                page.wait_for_timeout(4000)
+                harvest()
+                print("Serie C",label,"links:",len(links),flush=True)
+                if not links:
+                    print("Visible text:",page.locator("body").inner_text()[:2500],flush=True)
+                    print("Links:",page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText]).slice(0,100)"),flush=True)
+            except Exception as e:
+                print("Serie C",label,str(e)[:400],flush=True)
         browser.close()
     return links
 def discover_lnd(url):
