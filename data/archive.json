@@ -1672,6 +1672,14 @@
       "relevance": "nessun riferimento rilevato",
       "baseline": false,
       "notified": true
+    },
+    "https://files.figc.it/version/c:ZTI1OGFkYmMtMjU0OS00:NzlkZTA5MzQtZDhlOC00/CU_N_41_SGS_Convocazioni%20Stage%20%27Futsal%2B%27%20U16%20Maschile%20-%2030nov-3dic%202026.pdf": {
+      "source": "FIGC SGS",
+      "title": "CU_N_41_SGS_Convocazioni Stage 'Futsal+' U16 Maschile - 30nov-3dic 2026",
+      "first_seen": "2026-11-30T19:31:32.796016+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false,
+      "notified": true
     }
   },
   "sources": {
@@ -1681,25 +1689,25 @@
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-11-30T19:21:17.528014+00:00",
+      "last_check": "2026-11-30T19:31:32.796016+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-11-30T19:21:17.528014+00:00",
+      "last_check": "2026-11-30T19:31:32.796016+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-11-30T19:21:17.528014+00:00",
+      "last_check": "2026-11-30T19:31:32.796016+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-11-30T19:21:17.528014+00:00",
+      "last_check": "2026-11-30T19:31:32.796016+00:00",
       "count": 204,
       "status": "ok"
     }
