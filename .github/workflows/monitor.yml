@@ -18,7 +18,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: playwright install --with-deps chromium
       - run: python monitor.py
       - run: |
           git config user.name "monitor-bot"
