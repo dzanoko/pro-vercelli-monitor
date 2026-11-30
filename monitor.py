@@ -42,7 +42,10 @@ def discover_dynamic(url):
         for label in ["Comunicati","Circolari","Giudice Sportivo","Coppa Italia","Primavera","Lega Pro","Diritti Radio TV","Regolamenti"]:
             try:
                 response=page.goto(url,wait_until="domcontentloaded",timeout=30000)
-                print("Serie C HTTP",response.status if response else None,"URL",page.url,"TITLE",page.title(),flush=True)
+                if response and response.status in (403,429):
+                    browser.close()
+                    raise PermissionError("Serie C: accesso negato dal sito; verifica fonte alternativa autorizzata")
+                print("Serie C HTTP",response.status if response else None,"TITLE",page.title(),flush=True)
                 print("BODY",page.locator("body").inner_text()[:3500],flush=True)
                 print("FRAMES",[fr.url for fr in page.frames],flush=True)
                 harvest()
@@ -53,6 +56,8 @@ def discover_dynamic(url):
                 if not links:
                     print("Visible text:",page.locator("body").inner_text()[:2500],flush=True)
                     print("Links:",page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText]).slice(0,100)"),flush=True)
+            except PermissionError:
+                raise
             except Exception as e:
                 print("Serie C",label,str(e)[:400],flush=True)
         browser.close()
