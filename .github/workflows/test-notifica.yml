@@ -1,0 +1,16 @@
+name: Test notifica
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Invia notifica di prova
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          test -n "$NTFY_TOPIC" || { echo "Secret NTFY_TOPIC mancante"; exit 1; }
+          curl --fail --silent --show-error --max-time 30 -o /dev/null -H 'Title: PRO VERCELLI MONITOR' -H 'Priority: high' --data 'Notifica di prova: collegamento GitHub e ntfy funzionante.' "https://ntfy.sh/$NTFY_TOPIC"
+          echo "Notifica accettata dal server"
