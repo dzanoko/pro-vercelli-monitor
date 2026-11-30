@@ -34,15 +34,19 @@ def discover_dynamic(url):
     links={}
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
-        page=browser.new_page()
+        page=browser.new_page(locale="it-IT", viewport={"width":1440,"height":900})
         def harvest():
             for u,t in page.locator("a[href]").evaluate_all("(els)=>els.map(a=>[a.href,a.innerText])"):
                 if urlsplit(u).path.lower().endswith(".pdf"):
                     links[u]=t.strip() or u.split("/")[-1]
         for label in ["Comunicati","Circolari","Giudice Sportivo","Coppa Italia","Primavera","Lega Pro","Diritti Radio TV","Regolamenti"]:
             try:
-                page.goto(url,wait_until="domcontentloaded",timeout=30000)
-                page.get_by_role("heading",name=label,exact=True).first.click(timeout=8000)
+                response=page.goto(url,wait_until="domcontentloaded",timeout=30000)
+                print("Serie C HTTP",response.status if response else None,"URL",page.url,"TITLE",page.title(),flush=True)
+                print("BODY",page.locator("body").inner_text()[:3500],flush=True)
+                print("FRAMES",[fr.url for fr in page.frames],flush=True)
+                harvest()
+                page.get_by_text(label,exact=True).first.click(timeout=8000)
                 page.wait_for_timeout(4000)
                 harvest()
                 print("Serie C",label,"links:",len(links),flush=True)
