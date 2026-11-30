@@ -216,34 +216,1464 @@
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "nessun riferimento rilevato",
       "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_26_vercelli_26_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_26_vercelli_26_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/26VC_Recuperi_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "26VC_Recuperi_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/26VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "26VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/33BI_recuperi-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "33BI_recuperi",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/33BI_variazioni-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "33BI_variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/33BI_programma_gare_05_e_06_dicembre_2026-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "33BI_programma_gare_05_e_06_dicembre_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_25_vercelli_24_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_25_vercelli_24_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_ProgrammaGare_PrimiCalci_EsordientiMisti.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_ProgrammaGare_PrimiCalci_EsordientiMisti",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci7Anni_Gir9.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci7Anni_Gir9",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci7Anni_Gir10.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci7Anni_Gir10",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci7Anni_Gir11.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci7Anni_Gir11",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci7Anni_Gir12.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci7Anni_Gir12",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci8Anni_Gir7.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci8Anni_Gir7",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci8Anni_Gir8.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci8Anni_Gir8",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/25VC_PrimiCalci8Anni_Gir9.pdf": {
+      "source": "LND Vercelli",
+      "title": "25VC_PrimiCalci8Anni_Gir9",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/circolare-22-LND-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "circolare-22-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/ELENCO-AMMESSI-LEVEL-ECALCIO-A-5-procedura-di-iscrizione-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "ELENCO-AMMESSI-LEVEL-ECALCIO-A-5-procedura-di-iscrizione",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/BANDO-LEVEL-E-IL-CALCIO-NELLA-SCUOLA_DIC26-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "BANDO-LEVEL-E-IL-CALCIO-NELLA-SCUOLA_DIC26",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CRPVA_Deroghe-giovani-calciatrici-11-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-11",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_24_vercelli_19_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_24_vercelli_19_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/24VC_Recuperi_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "24VC_Recuperi_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/24VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "24VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CIRCOLARE-21-LND-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-21-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CU-172-LND-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-172-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/ELENCO-AMMESSI_CORSO-DIRIGENTE-ARBITRO-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "ELENCO-AMMESSI_CORSO-DIRIGENTE-ARBITRO",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CRPVA_Deroghe-giovani-calciatrici-10.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/31BI_variazioni-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "31BI_variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/31BI_programma_gare_28_e_29_novembre_2026-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "31BI_programma_gare_28_e_29_novembre_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_23_vercelli_12_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_23_vercelli_12_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/23VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "23VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/23VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "23VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_22_vercelli_09_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_22_vercelli_09_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/22VC_ProgrammaGare_PiccoliAmici.pdf": {
+      "source": "LND Vercelli",
+      "title": "22VC_ProgrammaGare_PiccoliAmici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CU-39-SGS-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-39-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CRPVA_DEROGHE-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_DEROGHE",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_21_vercelli_05_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_21_vercelli_05_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/21VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "21VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/21VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "21VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Cu_20_vercelli_02_11_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_20_vercelli_02_11_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci7Anni_Gir5.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci7Anni_Gir5",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci7Anni_Gir6.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci7Anni_Gir6",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci7Anni_Gir7.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci7Anni_Gir7",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci7Anni_Gir8.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci7Anni_Gir8",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci8Anni_Gir4.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci8Anni_Gir4",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci8Anni_Gir5.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci8Anni_Gir5",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_PrimiCalci8Anni_Gir6.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_PrimiCalci8Anni_Gir6",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/20VC_ProgrammaGare_PrimiCalci.pdf": {
+      "source": "LND Vercelli",
+      "title": "20VC_ProgrammaGare_PrimiCalci",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CU-147-LND.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-147-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CU_N_38_SGS_U13_Silver_2026_2027.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_38_SGS_U13_Silver_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CRPVA_Deroghe-giovani-calciatrici-19.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-19",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_19_vercelli_29_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_19_vercelli_29_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/19VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "19VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/19VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "19VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_18_vercelli_23_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_18_vercelli_23_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/18VC_RecuperiProgrammati.pdf": {
+      "source": "LND Vercelli",
+      "title": "18VC_RecuperiProgrammati",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CIRCOLARE-20-LND-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-20-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/BANDO-LEVEL-E-TECNICI-TORINO-CALCIO-A-5-26-27-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "BANDO-LEVEL-E-TECNICI-TORINO-CALCIO-A-5-26-27",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/C.U.-n.34-SGS-Graduatoria-di-Merito-Attivita-di-Base-2026-2027-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "C.U.-n.34-SGS-Graduatoria-di-Merito-Attivita-di-Base-2026-2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CU-n.35-SGS-Sistema-di-Qualita-Club-Giovanili-2026-Presentazione-Settore-Giovanile-Club-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-n.35-SGS-Sistema-di-Qualita-Club-Giovanili-2026-Presentazione-Settore-Giovanile-Club",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/PVA_Guida-alla-compilazione-dei-form-1-e-2-livello-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "PVA_Guida-alla-compilazione-dei-form-1-e-2-livello",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/PVA_Guida-alla-compilazione-dei-form-3-e-4-livello-5.pdf": {
+      "source": "LND Vercelli",
+      "title": "PVA_Guida-alla-compilazione-dei-form-3-e-4-livello",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CU-n.-36-SGS-Sviluppo-Torneo-di-Sviluppo-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-n.-36-SGS-Sviluppo-Torneo-di-Sviluppo",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CRPVA_Deroghe-giovani-calciatrici-16-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-16",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/25BI_variazioni-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "25BI_variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/25BI_programma_gare_30_31_ottobre_e_01_novembre_2026-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "25BI_programma_gare_30,_31_ottobre_e_01_novembre_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_17_vercelli_22_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_17_vercelli_22_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/17VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "17VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/17VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "17VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_16_vercelli_20_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_16_vercelli_20_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/16VC_PiccoliAmici.pdf": {
+      "source": "LND Vercelli",
+      "title": "16VC_PiccoliAmici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CIRCOLARE-19-LND-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-19-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CU_N_32_SGS_U12_Femminile_societa_Iscritte_2026_2027-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_32_SGS_U12_Femminile_societa_Iscritte_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/BANDO-CORSO-DIRIGENTE-ARBITRO-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "BANDO-CORSO-DIRIGENTE-ARBITRO",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CRPVA_Deroghe-giovani-calciatrici-13-1-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-13",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_15_vercelli_15_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_15_vercelli_15_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/15VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "15VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/15VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "15VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_Modalita_Piccoli_Amici.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_Modalità_Piccoli_Amici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/22BI_variazioni-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "22BI_variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/22BI_programma_gare_24_e_25_ottobre_2026-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "22BI_programma_gare_24_e_25_ottobre_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_14_vercelli_10_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_14_vercelli_10_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci7Anni_Gir1.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci7Anni_Gir1",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci7Anni_Gir2.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci7Anni_Gir2",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci7Anni_Gir3.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci7Anni_Gir3",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci7Anni_Gir4.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci7Anni_Gir4",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci8Anni_Gir1.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci8Anni_Gir1",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci8Anni_Gir2.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci8Anni_Gir2",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_PrimiCalci8Anni_Gir3.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_PrimiCalci8Anni_Gir3",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_ProgrammaPrimiCalci.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_ProgrammaPrimiCalci",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_Modalita_Gioco_Categorie_ADB.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_Modalita_Gioco_Categorie_ADB",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_ADB_Referto_Pulcini_Esordienti.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_ADB_Referto_Pulcini_Esordienti",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/14VC_ADB_Referto_PrimiCalcio_PiccoliAmici.pdf": {
+      "source": "LND Vercelli",
+      "title": "14VC_ADB_Referto_PrimiCalcio_PiccoliAmici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_13_vercelli_09_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_13_vercelli_09_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/13VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "13VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/13VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "13VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CIRCOLARE-18-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-18-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CU-124-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-124-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CRPVA_Deroghe-giovani-calciatrici-10-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/20BI_variazioni-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "20BI_variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/20BI_programma_gare_17_18_e_21_ottobre_2026-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "20BI_programma_gare_17,_18_e_21_ottobre_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Cu_12_vercelli_02_10_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_12_vercelli_02_10_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/12VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "12VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/12VC_Variazioni.pdf": {
+      "source": "LND Vercelli",
+      "title": "12VC_Variazioni",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/CRPVA_Deroghe-giovani-calciatrici-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_11_vercelli_25_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_11_vercelli_25_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Esordienti_2_Anno_Gir_A.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Esordienti_2_Anno_Gir_A",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Esordienti_1_Anno.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Esordienti_1_Anno",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Esordienti_Misti.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Esordienti_Misti",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Pulcini_2_Anno.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Pulcini_2_Anno",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Pulcini_1_Anno.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Pulcini_1_Anno",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_Pulcini_Misti.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_Pulcini_Misti",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/11VC_ProgrammaGare_ADB.pdf": {
+      "source": "LND Vercelli",
+      "title": "11VC_ProgrammaGare_ADB",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CIRCOLARE-16-LND-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-16-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CIRCOLARE-17-LND-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-17-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-109-LND-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-109-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-17-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-17",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_10_vercelli_24_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_10_vercelli_24_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/10VC_VariazioniGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "10VC_VariazioniGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/10VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "10VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_09_vercelli_22_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_09_vercelli_22_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/09VC_3C_Vercelli.pdf": {
+      "source": "LND Vercelli",
+      "title": "09VC_3C_Vercelli",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/09VC_Under15_Vercelli.pdf": {
+      "source": "LND Vercelli",
+      "title": "09VC_Under15_Vercelli",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/09VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "09VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_08_vercelli_18_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_08_vercelli_18_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-13-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-13",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-104-LND-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-104-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_07_vercelli_14_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_07_vercelli_14_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/07VC_ProgrammaGare.pdf": {
+      "source": "LND Vercelli",
+      "title": "07VC_ProgrammaGare",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/07VC_Coppa_Piemonte_2C_3C_Vercelli.pdf": {
+      "source": "LND Vercelli",
+      "title": "07VC_Coppa_Piemonte_2C_3C_Vercelli",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/07VC_Under14_Torneo_Precampionato.pdf": {
+      "source": "LND Vercelli",
+      "title": "07VC_Under14_Torneo_Precampionato",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_06_vercelli_11_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_06_vercelli_11_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU_N_20_SGS_U14_Pro_Gruppi-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_20_SGS_U14_Pro_Gruppi",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-7-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-7",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_05_vercelli_03_09_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_05_vercelli_03_09_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-16-SGS-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-16-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-17-SGS-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-17-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-18-SGS-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-18-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-83-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-83-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-68-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-68-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-74-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-74-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-87-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-87-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-88-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-88-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-11-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-11-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-12-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-12-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-13-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-13-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-14-LND-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-14-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-5-1.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-5",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CU-89-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-89-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Circolare-15-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-15-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-1-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "CRPVA_Deroghe-giovani-calciatrici-1",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/Cu_04_vercelli_20_08_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_04_vercelli_20_08_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/Cu_03_vercelli_07_08_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_03_vercelli_07_08_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_7_SettoreTecnicoFIGC_2026_2027-2-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_7_SettoreTecnicoFIGC_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-40-LND-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-40-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-45-LND-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-45-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-54-LND-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-54-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-57-LND-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-57-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/Circolare-1-AIA-2026-27-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "Circolare-1-AIA-2026-27",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-n.2-FIGC-SGS-Regolamentazione-ATTIVITA-DI-BASE-2026-2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-n.2-FIGC-SGS-Regolamentazione-ATTIVITA-DI-BASE-2026-2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-n.3-FIGC-SGS-Regolamentazione-ATTIVITA-DI-BASE-CALCIO-A-5-2026-2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-n.3-FIGC-SGS-Regolamentazione-ATTIVITA-DI-BASE-CALCIO-A-5-2026-2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_006_SGS_U12_Femminile_Regolamento_2026_2027-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_006_SGS_U12_Femminile_Regolamento_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_008_SGS_Regolamento_U13_Futsal_2026_2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_008_SGS_Regolamento_U13_Futsal_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_009_SGS_Regolamento_U13_Pro_Stagione_2026_2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_009_SGS_Regolamento_U13_Pro_Stagione_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_010_SGS_Regolamento_U14_Pro_Stagione_2026_2027-2.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_010_SGS_Regolamento_U14_Pro_Stagione_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_011_SGS_U15_Femminile_Regolamento_2026_2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_011_SGS_U15_Femminile_Regolamento_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU_N_012_SGS_U17_Femminile_Regolamento_2026_2027-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU_N_012_SGS_U17_Femminile_Regolamento_2026_2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-14-Circolare-esplicativa-2026-27-SGS-3.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-14-Circolare-esplicativa-2026-27-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-69-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-69-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/08/CU-70-LND-4.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-70-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Cu_02_vercelli_24_07_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_02_vercelli_24_07_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Cu_2_piemontevda_14_7_2026-2-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_2_piemontevda_14_7_2026-2",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-1-SGS-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-1-SGS",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-1-Tabella-modalita-di-gioco-Categorie-di-Base-e-Giovanili-2026-2027-6.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-1-Tabella-modalita-di-gioco-Categorie-di-Base-e-Giovanili-2026-2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-2-Lautoarbitraggio-Indicazioni-e-Linee-Guida-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-2-Lautoarbitraggio-Indicazioni-e-Linee-Guida",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-3-Progetto-GREEN-CARD-FAIR-PLAY-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-3-Progetto-GREEN-CARD-FAIR-PLAY",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-4-LOCANDINA-FIGC-Modalita-di-Gioco-Attivita-di-Base-A3-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-4-LOCANDINA-FIGC-Modalita-di-Gioco-Attivita-di-Base-A3",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-5a-Regole-del-Gioco-U6-U7-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-5a-Regole-del-Gioco-U6-U7",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-5b-Regole-del-Gioco-U6-U7-Futsal-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-5b-Regole-del-Gioco-U6-U7-Futsal",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-6a-Regole-del-Gioco-U8-U9-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-6a-Regole-del-Gioco-U8-U9",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-6b-Regole-del-Gioco-U8-U9-Futsal-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-6b-Regole-del-Gioco-U8-U9-Futsal",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-7a-Regole-del-Gioco-U10-U11-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-7a-Regole-del-Gioco-U10-U11",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-7b-Regole-del-Gioco-U10-U11-Futsal-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-7b-Regole-del-Gioco-U10-U11-Futsal",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-8a-Regole-del-Gioco-U12-U13-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-8a-Regole-del-Gioco-U12-U13",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-8b-Regole-del-Gioco-U12-U13-Futsal-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-8b-Regole-del-Gioco-U12-U13-Futsal",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-9-Modulo-richiesta-deroghe-calciatrici-2026-2027-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-9-Modulo-richiesta-deroghe-calciatrici-2026-2027",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-10-Linee-Guida-per-la-Stipula-di-una-Convenzione-Scuola-Societa-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-10-Linee-Guida-per-la-Stipula-di-una-Convenzione-Scuola-Societa",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-13-MODULO-FAC-SIMILE-CENTRI-ESTIVI-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-13-MODULO-FAC-SIMILE-CENTRI-ESTIVI",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Allegato-14-MODULO-FAC-SIMILE-OPEN-DAY-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Allegato-14-MODULO-FAC-SIMILE-OPEN-DAY",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-399-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-399-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-402-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-402-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-403-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-403-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-3-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-3-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-7-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-7-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-9-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-9-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-19-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-19-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-29-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-29-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU-30-LND-8.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU-30-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CIRCOLARE-3-LND-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-3-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CIRCOLARE-9-LND-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-9-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "PDF senza testo",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CIRCOLARE-10-LND-9.pdf": {
+      "source": "LND Vercelli",
+      "title": "CIRCOLARE-10-LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Cu_01_vercelli_03_07_2026.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_01_vercelli_03_07_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Cu_1_piemontevda_01_07_2026-7.pdf": {
+      "source": "LND Vercelli",
+      "title": "Cu_1_piemontevda_01_07_2026",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU8_LND.pdf": {
+      "source": "LND Vercelli",
+      "title": "CU8_LND",
+      "first_seen": "2026-11-30T08:56:29.947289+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
     }
   },
   "sources": {
     "Serie C": {
-      "last_check": "2026-11-30T08:48:41.248612+00:00",
+      "last_check": "2026-11-30T08:56:29.947289+00:00",
       "status": "Nessun PDF diretto individuato: adattatore da verificare"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-11-30T08:48:41.248612+00:00",
+      "last_check": "2026-11-30T08:56:29.947289+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-11-30T08:48:41.248612+00:00",
+      "last_check": "2026-11-30T08:56:29.947289+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-11-30T08:48:41.248612+00:00",
+      "last_check": "2026-11-30T08:56:29.947289+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
-      "last_check": "2026-11-30T08:48:41.248612+00:00",
-      "status": "Nessun PDF diretto individuato: adattatore da verificare"
+      "initialized": true,
+      "last_check": "2026-11-30T08:56:29.947289+00:00",
+      "count": 204,
+      "status": "ok"
     }
   }
 }
