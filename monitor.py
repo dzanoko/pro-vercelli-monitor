@@ -145,7 +145,7 @@ def main():
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
-            if d.get("baseline") or d.get("notified"): continue
+            if d.get("baseline") or d.get("notified") or d.get("relevance") != "Pro Vercelli": continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
                 payload={"topic":topic,"title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d["relevance"]+"\n"+u,"click":u}
