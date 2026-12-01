@@ -33,7 +33,8 @@
       "title": "C.U. LNPB n. 67 - Giudice Sportivo 9a giornata Primavera 2 Cisalfa Sport",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Giudice sportivo: provvedimenti e risultati · Sampdoria – Pro Vercelli 3-0"
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n._66_del_24.11.2026_-_Programma_gare_10a_giornata_Campionato_Primavera_2_Cisalfa_Sport_2026-2027.pdf": {
       "source": "Lega B",
@@ -1129,7 +1130,8 @@
       "title": "Cu_08_vercelli_18_09_2026",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-13-3.pdf": {
       "source": "LND Vercelli",
@@ -1186,7 +1188,8 @@
       "title": "CU_N_20_SGS_U14_Pro_Gruppi",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-7-6.pdf": {
       "source": "LND Vercelli",
@@ -1694,7 +1697,8 @@
       "title": "Cu_1_piemontevda_01_07_2026",
       "first_seen": "2026-11-30T08:56:29.947289+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/07/CU8_LND.pdf": {
       "source": "LND Vercelli",
@@ -4104,43 +4108,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T22:28:51.620453+00:00",
+      "last_check": "2026-12-01T22:31:47.904876+00:00",
       "count": 61,
       "status": "ok"
     }
