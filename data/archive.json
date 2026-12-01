@@ -3991,37 +3991,37 @@
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T17:36:23.120070+00:00",
+      "last_check": "2026-12-01T17:46:25.044407+00:00",
       "count": 61,
       "status": "ok"
     }
