@@ -1,0 +1,50 @@
+name: Test Serie C News
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pypdf
+      - name: Test public news and PDF
+        run: |
+          python - <<'PY'
+          import requests, io, re
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin, urlsplit
+          from pypdf import PdfReader
+          base = 'https://www.seriec.com/news'
+          r = requests.get(base, timeout=30)
+          print('NEWS HTTP', r.status_code, flush=True)
+          r.raise_for_status()
+          soup = BeautifulSoup(r.text, 'html.parser')
+          articles = list(dict.fromkeys(urljoin(r.url,a['href']) for a in soup.select('a[href]') if '/news-detail/' in a['href']))
+          articles = [u for u in articles if urlsplit(u).netloc == urlsplit(base).netloc]
+          known = 'https://www.seriec.com/news-detail/giudice-sportivo-13-gg-6-9-nov26'
+          print('Articles discovered:', len(articles), flush=True)
+          success = 0
+          for u in list(dict.fromkeys([known]+articles))[:12]:
+              try:
+                  a = requests.get(u, timeout=15)
+                  print('ARTICLE', a.status_code, u, flush=True)
+                  if a.status_code in (401,403,429):
+                      break
+                  a.raise_for_status()
+                  for p in set(urljoin(a.url,x['href']) for x in BeautifulSoup(a.text,'html.parser').select('a[href]') if urlsplit(x['href']).path.lower().endswith('.pdf')):
+                      q = requests.get(p, timeout=20)
+                      print('PDF',q.status_code,p,flush=True)
+                      q.raise_for_status()
+                      t = ' '.join(page.extract_text() or '' for page in PdfReader(io.BytesIO(q.content)).pages)
+                      print('Characters:',len(t),'Pro Vercelli:',bool(re.search(r'pro[\s.\-]*vercelli',t,re.I)),flush=True)
+                      success += bool(t.strip())
+              except Exception as e:
+                  print(type(e).__name__,str(e),flush=True)
+          if not success:
+              raise SystemExit('No readable PDF verified')
+          print('Readable PDFs:',success)
+          PY
