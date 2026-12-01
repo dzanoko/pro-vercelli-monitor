@@ -42,7 +42,8 @@
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "ocr_attempts": 1
+      "ocr_attempts": 1,
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._44_del_24.11.2026_-_Aggiornamento_numerazioni_maglie_da_gioco_Serie_BKT_2026-2027.pdf": {
       "source": "Lega B",
@@ -107,7 +108,8 @@
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "ocr_attempts": 1
+      "ocr_attempts": 1,
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n.39_Analisi_Football_Benchmark_sulal_Serie_BKT.pdf": {
       "source": "Lega B",
@@ -121,7 +123,8 @@
       "title": "C.U. LNPB n. 61 - Giudice Sportivo 8a giornata Primavera 2 Cisalfa Sport",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Giudice sportivo: provvedimenti e risultati · riferimento alla Pro Vercelli"
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n.38_Assemblea_Lega_Serie_B_10_novembre.pdf": {
       "source": "Lega B",
@@ -157,7 +160,8 @@
       "title": "c.u.060 - Variazioni 29-11-2026",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Variazioni o recuperi delle gare · Pro Vercelli – Novara"
     },
     "https://files.figc.it/version/c:NzBhNzY2MWItYzk1Zi00:ZWU3ZGQyZWQtY2ZjZS00/c.u.024F%20-%20risultati%20gare%20del%2022-11-2026.pdf": {
       "source": "FIGC SGS",
@@ -4108,43 +4112,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T22:31:47.904876+00:00",
+      "last_check": "2026-12-01T22:41:02.950914+00:00",
       "count": 61,
       "status": "ok"
     }
