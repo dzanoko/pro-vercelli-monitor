@@ -1861,7 +1861,8 @@
       "title": "Cu_14_piemontevda_10_9_2026.",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CALENDARIO-GARE-FASE-DI-QUALIFICAZIONE-UNDER-14-REGIONALE.pdf": {
       "source": "LND Piemonte VDA",
@@ -1903,7 +1904,8 @@
       "title": "CU_N_20_SGS_U14_Pro_Gruppi",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/CRPVA_Deroghe-giovani-calciatrici-7.pdf": {
       "source": "LND Piemonte VDA",
@@ -1959,7 +1961,8 @@
       "title": "Cu_18_piemontevda_14_9_2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/09/Cu_19_piemontevda_15_9_2026.pdf": {
       "source": "LND Piemonte VDA",
@@ -1980,7 +1983,8 @@
       "title": "Cu_1_piemontevda_01_07_2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/07/MODULO-2.pdf": {
       "source": "LND Piemonte VDA",
@@ -4012,43 +4016,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "last_check": "2026-12-01T18:43:33.343582+00:00",
       "count": 61,
       "status": "ok"
     }
