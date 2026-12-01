@@ -2498,7 +2498,8 @@
       "title": "Cu_33_piemontevda_8_10_2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/10/33REG_VARIAZIONI.pdf": {
       "source": "LND Piemonte VDA",
@@ -2512,7 +2513,8 @@
       "title": "CALENDARIO GARE 17 E 18 OTTOBRE 2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/10/COPPA-ITALIA-ECCELLENZA.pdf": {
       "source": "LND Piemonte VDA",
@@ -2582,7 +2584,8 @@
       "title": "Cu_37_piemontevda_15_10_2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · Biellese – Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/10/37REG_VARIAZIONI.pdf": {
       "source": "LND Piemonte VDA",
@@ -2596,7 +2599,8 @@
       "title": "CALENDARIO GARE 23 E 24 OTTOBRE 2026",
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/10/coppa-italia-promozione.pdf": {
       "source": "LND Piemonte VDA",
@@ -4032,43 +4036,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T19:21:11.447299+00:00",
+      "last_check": "2026-12-01T19:31:21.699181+00:00",
       "count": 61,
       "status": "ok"
     }
