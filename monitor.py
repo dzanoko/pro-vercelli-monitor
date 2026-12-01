@@ -10,6 +10,8 @@ SOURCES = {
  "Lega B":"https://www.legab.it/documentazione",
  "FIGC SGS":"https://www.figc.it/it/giovani/norme/comunicati",
  "CR Lombardia":"https://www.crlombardia.it/comunicati?content_category_value_id=27&delegazioni%5B%5D=12",
+ "LND Piemonte VDA":"https://piemontevda.lnd.it/comunicati-ufficiali-piemonte-valle-daosta-2026-2027/",
+ "LND Variazioni gare":"https://piemontevda.lnd.it/variazioni-gare/",
  "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/"
 }
 session=requests.Session()
@@ -77,6 +79,25 @@ def discover_lnd(url):
         except requests.RequestException:
             continue
     return links
+def discover_regional(url, variations=False):
+    r=fetch(url)
+    soup=BeautifulSoup(r.text,"html.parser")
+    links=discover(url)
+    articles=set()
+    for a in soup.select("h2 a[href], h3 a[href], h4 a[href]"):
+        u=urljoin(r.url,a["href"])
+        if urlsplit(u).netloc!=urlsplit(url).netloc: continue
+        slug=urlsplit(u).path.strip("/")
+        title=" ".join(a.stripped_strings)
+        if variations:
+            match=re.search(r"variazion|rinvi|recuper",title+" "+slug,re.I) and re.search(r"2026|2027",slug+" "+title)
+        else:
+            match=re.match(r"cu[_.-]*\d+[_.-]*piemonte",slug,re.I) and re.search(r"2026|2027",slug)
+        if match and not slug.endswith(".pdf"): articles.add(u)
+    if not articles and not links: raise ValueError("Nessun articolo regionale individuato")
+    for u in sorted(articles):
+        links.update(discover(u))
+    return links
 def inspect(url,title):
     try:
         r=fetch(url)
@@ -107,7 +128,7 @@ def main():
             data["sources"].setdefault(name,{}).update(status="sospeso su richiesta")
             continue
         try:
-            links=discover_dynamic(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover(url)
+            links=discover_dynamic(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
