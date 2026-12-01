@@ -140,6 +140,42 @@ def inspect(url,title):
         return "nessun riferimento rilevato" if body.strip() else "PDF senza testo"
     except Exception:
         return "non verificato"
+def preview(url,title):
+    # Public dashboard: do not copy player names or individual disciplinary details.
+    label=title.lower()
+    if re.search(r"giudice|disciplin|sanzion",label):
+        kind="Giudice sportivo: provvedimenti e risultati"
+    elif re.search(r"variazion|rinvi|recuper",label):
+        kind="Variazioni o recuperi delle gare"
+    elif re.search(r"programma|calendar",label):
+        kind="Programmazione delle gare"
+    elif re.search(r"convocazion",label):
+        kind="Convocazioni"
+    elif re.search(r"cartellin",label):
+        kind="Comunicazione relativa ai cartellini"
+    else:
+        kind="Comunicazione ufficiale"
+    try:
+        r=fetch(url)
+        if len(r.content)>30_000_000: return kind+" · riferimento alla Pro Vercelli"
+        body="\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.content)).pages)
+        teams=["Cittadella","Venezia","Padova","Vicenza","Brescia","Como","Novara","Alessandria","Renate","Lecco","Monza","Inter","Milan","Torino","Juventus","Sampdoria","Genoa","Entella","Sudtirol","Modena","Mantova","Pergolettese","Pro Patria","AlbinoLeffe","Trento","Feralpisalo","Union Brescia","Arezzo","Livorno","Pontedera","Bra","Casale","Biellese"]
+        pv=r"(?:F[.]?C[.]?\s+)?Pro\s*Vercelli(?:\s+1892)?"
+        for line in body.splitlines():
+            if not re.search(pv,line,re.I): continue
+            for team in teams:
+                other=r"\b"+re.escape(team)+r"\b"
+                m=re.search(pv+r"\s*[-–:]?\s*"+other,line,re.I)
+                n=re.search(other+r"\s*[-–:]?\s*"+pv,line,re.I)
+                if m or n:
+                    fixture="Pro Vercelli – "+team if m else team+" – Pro Vercelli"
+                    score=re.search(r"\b([0-9]{1,2})\s*[-:]\s*([0-9]{1,2})\s*$",line)
+                    if score and "giudice" in label: fixture+=" "+score.group(1)+"-"+score.group(2)
+                    return kind+" · "+fixture
+    except Exception:
+        pass
+    return kind+" · riferimento alla Pro Vercelli"
+
 def main():
     path=Path("data/archive.json")
     data=json.loads(path.read_text()) if path.exists() else {"documents":{},"sources":{}}
@@ -160,13 +196,17 @@ def main():
     for u,d in pending[:3]:
         d["relevance"]=inspect(u,d["title"])
         d["ocr_attempts"]=d.get("ocr_attempts",0)+1
+    # Gradual backfill, newest documents first; no additional notifications for historical entries.
+    candidates=sorted(((u,d) for u,d in data["documents"].items() if d.get("relevance")=="Pro Vercelli" and not d.get("preview")),key=lambda x:(not x[1].get("baseline"),x[1]["first_seen"]),reverse=True)
+    for u,d in candidates[:4]:
+        d["preview"]=preview(u,d["title"])
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
             if d.get("baseline") or d.get("notified") or d.get("relevance") != "Pro Vercelli": continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
-                payload={"topic":topic,"title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d["relevance"]+"\n"+u,"click":u}
+                payload={"topic":topic,"title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
                 d["notification_attempts"]=d.get("notification_attempts",0)+1
                 r=requests.post("https://ntfy.sh",json=payload,timeout=15)
                 r.raise_for_status()
