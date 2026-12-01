@@ -6,13 +6,13 @@ import json, re, io, datetime, os, subprocess, tempfile, time
 from pypdf import PdfReader
 
 SOURCES = {
- "Serie C":"https://www.seriec.com/documentazione",
  "Lega B":"https://www.legab.it/documentazione",
  "FIGC SGS":"https://www.figc.it/it/giovani/norme/comunicati",
  "CR Lombardia":"https://www.crlombardia.it/comunicati?content_category_value_id=27&delegazioni%5B%5D=12",
  "LND Piemonte VDA":"https://piemontevda.lnd.it/comunicati-ufficiali-piemonte-valle-daosta-2026-2027/",
  "LND Variazioni gare":"https://piemontevda.lnd.it/variazioni-gare/",
- "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/"
+ "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/",
+ "Serie C":"https://www.seriec.com/news"
 }
 session=requests.Session()
 session.headers["User-Agent"]="ProVercelliMonitor/1.0 (public document monitoring)"
@@ -30,6 +30,27 @@ def discover(url):
         title=" ".join(a.stripped_strings)
         if urlsplit(u).path.lower().endswith(".pdf"):
             links[u]=title or urlsplit(u).path.rsplit("/",1)[-1]
+    return links
+def discover_news(url):
+    r=fetch(url)
+    soup=BeautifulSoup(r.text,"html.parser")
+    links={}
+    articles=[]
+    for a in soup.select("a[href]"):
+        u=urljoin(r.url,a["href"])
+        if urlsplit(u).scheme not in ("http","https"): continue
+        if urlsplit(u).path.lower().endswith(".pdf"):
+            links[u]=" ".join(a.stripped_strings) or u.rsplit("/",1)[-1]
+        elif urlsplit(u).netloc==urlsplit(url).netloc and "/news-detail/" in urlsplit(u).path:
+            if u not in articles: articles.append(u)
+    for u in articles[:30]:
+        try:
+            links.update(discover(u))
+        except requests.HTTPError as e:
+            if e.response is not None and e.response.status_code in (401,403,429): raise
+            print("Serie C article:",str(e),flush=True)
+        except requests.RequestException as e:
+            print("Serie C article:",str(e),flush=True)
     return links
 def discover_dynamic(url):
     from playwright.sync_api import sync_playwright
@@ -124,11 +145,8 @@ def main():
     data=json.loads(path.read_text()) if path.exists() else {"documents":{},"sources":{}}
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
-        if name == "Serie C":
-            data["sources"].setdefault(name,{}).update(status="sospeso su richiesta")
-            continue
         try:
-            links=discover_dynamic(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
+            links=discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
