@@ -175,7 +175,8 @@
       "title": "c.u.059 - risultati gare del 22-11-2026",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli"
     },
     "https://files.figc.it/version/c:MzhkNDAwN2ItMmRkYi00:NTA3OTNjNjUtZjFlZi00/c.u.058%20-%20autorizzazione%20art.%2034%20comma%203%20NOIF.pdf": {
       "source": "FIGC SGS",
@@ -203,7 +204,8 @@
       "title": "c.u.057 - Variazioni 22-11-2026",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli"
     },
     "https://files.figc.it/version/c:OTc5NTBjZWQtZWMzMC00:YmNhYTJkZTktZTUwOS00/c.u.022F%20-%20risultati%20gare%20del%2015-11-2026.pdf": {
       "source": "FIGC SGS",
@@ -217,7 +219,8 @@
       "title": "c.u.056 - risultati gare del 15-11-2026",
       "first_seen": "2026-11-30T08:48:41.248612+00:00",
       "relevance": "Pro Vercelli",
-      "baseline": true
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · Lecco – Pro Vercelli"
     },
     "https://www.crlombardia.it/docs/Contatti_CRL_2025_2026.pdf": {
       "source": "CR Lombardia",
@@ -4112,43 +4115,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T22:41:02.950914+00:00",
+      "last_check": "2026-12-01T22:51:03.385985+00:00",
       "count": 61,
       "status": "ok"
     }
