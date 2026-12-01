@@ -3951,6 +3951,13 @@
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "nessun riferimento rilevato",
       "baseline": true
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.69_Giudice_sportivo_14a_giornata_Serie_BKT.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.69 Giudice sportivo 14a giornata Serie BKT",
+      "first_seen": "2026-12-01T12:21:06.220598+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
     }
   },
   "sources": {
@@ -3960,37 +3967,37 @@
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T12:11:03.739020+00:00",
+      "last_check": "2026-12-01T12:21:06.220598+00:00",
       "count": 61,
       "status": "ok"
     }
