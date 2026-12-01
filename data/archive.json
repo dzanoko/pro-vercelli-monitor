@@ -3969,7 +3969,8 @@
       "notification_id": "PNqDhn5FsXa4",
       "notification_time": 1796137385,
       "notified": true,
-      "notification_status": "accepted"
+      "notification_status": "accepted",
+      "preview": "Giudice sportivo: provvedimenti e risultati · Pro Vercelli – Cittadella 1-1"
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n._71_del_01.12.2026_-_Programma_gare_11a_giornata_Campionato_Primavera_2_Cisalfa_Sport_2026-2027.pdf": {
       "source": "Lega B",
@@ -3981,47 +3982,73 @@
       "notification_id": "t7PybqIFSFSM",
       "notification_time": 1796138981,
       "notified": true,
-      "notification_status": "accepted"
+      "notification_status": "accepted",
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
+    },
+    "https://www.seriec.com/storage/app/media//comunicati/2026-2027/Campionato/2627-73DIV.pdf": {
+      "source": "Serie C",
+      "title": "Comunicato 73DIV",
+      "first_seen": "2026-12-01T18:33:04.761751+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · Cittadella – Pro Vercelli"
+    },
+    "https://www.seriec.com/storage/app/media//comunicati/2026-2027/Campionato/2627-69DIV.pdf": {
+      "source": "Serie C",
+      "title": "Comunicato 69DIV",
+      "first_seen": "2026-12-01T18:33:04.761751+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": true,
+      "preview": "Comunicazione ufficiale · Pro Vercelli – Novara"
+    },
+    "https://www.seriec.com/storage/app/media/Diritti%20Radio%20TV/2026-27/Pacchetto_nazionale_dirette_a_pagamento_Stagioni_2028-2031.pdf": {
+      "source": "Serie C",
+      "title": "PACCHETTO NAZIONALE DIRETTE A PAGAMENTO STAGIONI SPORTIVE 2028/2029, 2029/2030 E 2030/2031",
+      "first_seen": "2026-12-01T18:33:04.761751+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": true
     }
   },
   "sources": {
     "Serie C": {
-      "last_check": "2026-11-30T09:07:22.529873+00:00",
-      "status": "sospeso su richiesta"
+      "initialized": true,
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
+      "count": 3,
+      "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-01T18:21:03.475269+00:00",
+      "last_check": "2026-12-01T18:33:04.761751+00:00",
       "count": 61,
       "status": "ok"
     }
