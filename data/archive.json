@@ -3393,7 +3393,8 @@
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/11/CALENDARIO-GARE-DEL-8-DICEMBRE-2026.pdf": {
       "source": "LND Piemonte VDA",
@@ -3422,7 +3423,8 @@
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli"
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/07/Cu_5_piemontevda_30_7_2026.pdf": {
       "source": "LND Piemonte VDA",
@@ -3724,7 +3726,8 @@
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli"
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/06/VARIAZIONE-RATIFICATA-IL-19-GIUGNO-2026-1.pdf": {
       "source": "LND Variazioni gare",
@@ -3802,7 +3805,8 @@
       "first_seen": "2026-12-01T10:31:26.651040+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli"
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/02/RINVII-E-VARIAZIONI-RATIFICATE-IL-13-e-14-FEBBRAIO-2026-15.pdf": {
       "source": "LND Variazioni gare",
@@ -4183,43 +4187,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-02T15:45:18.193581+00:00",
+      "last_check": "2026-12-02T15:51:12.473144+00:00",
       "count": 61,
       "status": "ok"
     }
