@@ -4073,7 +4073,8 @@
       "notification_time": 1796137385,
       "notified": true,
       "notification_status": "accepted",
-      "preview": "Giudice sportivo: provvedimenti e risultati · Pro Vercelli – Cittadella 1-1"
+      "preview": "Giudice sportivo: provvedimenti e risultati · Pro Vercelli – Cittadella 1-1",
+      "preview_version": 2
     },
     "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n._71_del_01.12.2026_-_Programma_gare_11a_giornata_Campionato_Primavera_2_Cisalfa_Sport_2026-2027.pdf": {
       "source": "Lega B",
@@ -4086,7 +4087,8 @@
       "notification_time": 1796138981,
       "notified": true,
       "notification_status": "accepted",
-      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli"
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://www.seriec.com/storage/app/media//comunicati/2026-2027/Campionato/2627-73DIV.pdf": {
       "source": "Serie C",
@@ -4094,7 +4096,8 @@
       "first_seen": "2026-12-01T18:33:04.761751+00:00",
       "relevance": "Pro Vercelli",
       "baseline": true,
-      "preview": "Comunicazione ufficiale · Cittadella – Pro Vercelli"
+      "preview": "Comunicazione ufficiale · Cittadella – Pro Vercelli",
+      "preview_version": 2
     },
     "https://www.seriec.com/storage/app/media//comunicati/2026-2027/Campionato/2627-69DIV.pdf": {
       "source": "Serie C",
@@ -4117,54 +4120,62 @@
       "first_seen": "2026-12-02T13:45:16.300450+00:00",
       "relevance": "Pro Vercelli",
       "baseline": false,
-      "preview": "Comunicazione ufficiale · Pro Vercelli – Novara",
+      "preview": "Under 17 Serie C: Pro Vercelli – Novara 1-2, 1 tecnici ammoniti, 2 calciatori ammoniti | Under 15 Serie C: Pro Vercelli – Novara 3-3, 2 calciatori ammoniti, 1 calciatore squalificato (1 gg)",
       "notification_attempts": 1,
       "notification_id": "15A7DTnCr7kb",
       "notification_time": 1796219209,
       "notified": true,
-      "notification_status": "accepted"
+      "notification_status": "accepted",
+      "preview_version": 2
+    },
+    "https://files.figc.it/version/c:ZDJkNWFiMzktNzE5Ni00:Mjg5MGIyYmMtMWU4Yi00/c.u.025F%20-%20risultati%20gare%20dal%2028%20al%2029-11-2026.pdf": {
+      "source": "FIGC SGS",
+      "title": "c.u.025F - risultati gare dal 28 al 29-11-2026",
+      "first_seen": "2026-12-02T13:52:58.726192+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 204,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-02T13:45:16.300450+00:00",
+      "last_check": "2026-12-02T13:52:58.726192+00:00",
       "count": 61,
       "status": "ok"
     }
