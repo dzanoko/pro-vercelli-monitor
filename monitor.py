@@ -140,6 +140,44 @@ def inspect(url,title):
         return "nessun riferimento rilevato" if body.strip() else "PDF senza testo"
     except Exception:
         return "non verificato"
+def structured_preview(body):
+    sections={}
+    current=None
+    role=None
+    sanction=None
+    club=r"\(\s*PRO\s+VERCELLI(?:\s+1892)?\s*\)"
+    for raw in body.splitlines():
+        line=raw.strip()
+        m=re.match(r"Campionato\s+Nazionale\s+(Under\s+\d+|Primavera\s+\d+)(.*)",line,re.I)
+        if m:
+            current=m.group(1).title()+" "+m.group(2).strip()
+            current=current.strip()
+            role=sanction=None
+            continue
+        if not current: continue
+        if re.match(r"A CARICO DE",line,re.I):
+            role="tecnici" if "TECNIC" in line.upper() else "dirigenti" if "DIRIGENT" in line.upper() else "calciatori" if "CALCIATOR" in line.upper() else None
+            sanction=None
+        if re.match(r"AMMONIZIONE",line,re.I): sanction="diffida" if "DIFFIDA" in line.upper() else "ammoniti"
+        if re.match(r"Squalifica",line,re.I): sanction=None
+        fixture=re.match(r"(.+?)\s+[-–]\s+(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})(?:\s|$)",line)
+        if fixture and any(re.fullmatch(r"PRO\s+VERCELLI(?:\s+1892)?",fixture.group(i).strip(),re.I) for i in (1,2)):
+            d=sections.setdefault(current,{"results":[],"counts":{},"bans":[]})
+            d["results"].append(f"{fixture.group(1).title()} – {fixture.group(2).title()} {fixture.group(3)}-{fixture.group(4)}")
+        n=len(re.findall(club,line,re.I))
+        if not n or not role: continue
+        d=sections.setdefault(current,{"results":[],"counts":{},"bans":[]})
+        ban=re.match(r"Squalifica per (\d+) giornat",line,re.I)
+        if ban: d["bans"].append(f"1 { {'calciatori':'calciatore','tecnici':'tecnico','dirigenti':'dirigente'}[role]} squalificato ({ban.group(1)} gg)")
+        elif sanction:
+            k=(role,sanction)
+            d["counts"][k]=d["counts"].get(k,0)+n
+    parts=[]
+    for category,d in sections.items():
+        items=d["results"]+[f"{n} {role} {'ammoniti con diffida' if typ=='diffida' else 'ammoniti'}" for (role,typ),n in d["counts"].items()]+d["bans"]
+        if items: parts.append(category+": "+", ".join(items))
+    return " | ".join(parts)
+
 def preview(url,title):
     # Public dashboard: do not copy player names or individual disciplinary details.
     label=title.lower()
@@ -159,6 +197,8 @@ def preview(url,title):
         r=fetch(url)
         if len(r.content)>30_000_000: return kind+" · riferimento alla Pro Vercelli"
         body="\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.content)).pages)
+        structured=structured_preview(body)
+        if structured: return structured
         teams=["Cittadella","Venezia","Padova","Vicenza","Brescia","Como","Novara","Alessandria","Renate","Lecco","Monza","Inter","Milan","Torino","Juventus","Sampdoria","Genoa","Entella","Sudtirol","Modena","Mantova","Pergolettese","Pro Patria","AlbinoLeffe","Trento","Feralpisalo","Union Brescia","Arezzo","Livorno","Pontedera","Bra","Casale","Biellese"]
         pv=r"(?:F[.]?C[.]?\s+)?Pro\s*Vercelli(?:\s+1892)?"
         for line in body.splitlines():
@@ -197,9 +237,10 @@ def main():
         d["relevance"]=inspect(u,d["title"])
         d["ocr_attempts"]=d.get("ocr_attempts",0)+1
     # Gradual backfill, newest documents first; no additional notifications for historical entries.
-    candidates=sorted(((u,d) for u,d in data["documents"].items() if d.get("relevance")=="Pro Vercelli" and not d.get("preview")),key=lambda x:(not x[1].get("baseline"),x[1]["first_seen"]),reverse=True)
+    candidates=sorted(((u,d) for u,d in data["documents"].items() if d.get("relevance")=="Pro Vercelli" and d.get("preview_version",0)<2),key=lambda x:(not x[1].get("baseline"),x[1]["first_seen"]),reverse=True)
     for u,d in candidates[:4]:
         d["preview"]=preview(u,d["title"])
+        d["preview_version"]=2
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
