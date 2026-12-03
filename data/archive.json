@@ -4551,43 +4551,43 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 2,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-03T21:41:13.866643+00:00",
+      "last_check": "2026-12-03T21:51:26.858199+00:00",
       "count": 61,
       "status": "ok"
     }
