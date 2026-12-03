@@ -4308,48 +4308,146 @@
       "first_seen": "2026-12-03T14:41:21.871822+00:00",
       "relevance": "nessun riferimento rilevato",
       "baseline": false
+    },
+    "https://files.figc.it/version/c:Yzg2MzhlNjQtZTkxZS00:OGRhODIyNjctMjdlNS00/c.u.026F%20-%20variazioni%20gare%20del%2006-12-2026.pdf": {
+      "source": "FIGC SGS",
+      "title": "c.u.026F - variazioni gare del 06-12-2026",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
+    },
+    "https://files.figc.it/version/c:NzllYjc5NTEtMzVkNS00:MDYxZDJiYTgtMjNmMS00/c.u.063%20-%20Variazioni%2006-12-2026.pdf": {
+      "source": "FIGC SGS",
+      "title": "c.u.063 - Variazioni 06-12-2026",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": false,
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "69FswsW2qXTG",
+      "notification_time": 1796313796,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Cu_54_piemontevda_3_12_2026.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "Cu_54_piemontevda_3_12_2026",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": false,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "utavJWPgD25c",
+      "notification_time": 1796313797,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/54REG_VARIAZIONI.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "54REG_VARIAZIONI",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/54REG_RECUPERI.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "54REG_RECUPERI",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/classifiche-femminile.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "classifiche femminile",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": false,
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "ZVhC56IS0Q9X",
+      "notification_time": 1796313797,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CALENDARIO-GARE-12-E-13-DICEMBRE-2026.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CALENDARIO GARE 12 E 13 DICEMBRE 2026",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "Pro Vercelli",
+      "baseline": false,
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "0ODq50VbotRK",
+      "notification_time": 1796313797,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/COPPA-PRIMA-CATEGORIA.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "COPPA PRIMA CATEGORIA",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CRPVA_Deroghe-giovani-calciatrici.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CRPVA_Deroghe giovani calciatrici",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/cu-197-lnd.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "cu 197 lnd",
+      "first_seen": "2026-12-03T16:01:33.787811+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 2,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
-      "count": 263,
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
+      "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-03T15:51:08.193973+00:00",
+      "last_check": "2026-12-03T16:01:33.787811+00:00",
       "count": 61,
       "status": "ok"
     }
