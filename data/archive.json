@@ -4301,48 +4301,55 @@
       "first_seen": "2026-12-03T11:31:22.853085+00:00",
       "relevance": "nessun riferimento rilevato",
       "baseline": false
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._49_del_03.12.2026_-_Lega_Serie_B_a_sostegno_delle_persone_con_disabilita.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 49 - Lega Serie B sostiene i diritti delle persone con disabilità",
+      "first_seen": "2026-12-03T14:41:21.871822+00:00",
+      "relevance": "nessun riferimento rilevato",
+      "baseline": false
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 3,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 1,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 263,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-03T14:31:26.770177+00:00",
+      "last_check": "2026-12-03T14:41:21.871822+00:00",
       "count": 61,
       "status": "ok"
     }
