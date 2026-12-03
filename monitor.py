@@ -31,6 +31,31 @@ def discover(url):
         if urlsplit(u).path.lower().endswith(".pdf"):
             links[u]=title or urlsplit(u).path.rsplit("/",1)[-1]
     return links
+def discover_lombardia(url):
+    r=fetch(url)
+    soup=BeautifulSoup(r.text,"html.parser")
+    pages={}
+    for a in soup.select("a[href]"):
+        u=urljoin(r.url,a["href"])
+        if urlsplit(u).netloc==urlsplit(r.url).netloc and re.search(r"/documenti/\d+(?:/|$)",urlsplit(u).path):
+            pages[u]=" ".join(a.stripped_strings)
+    # Known missed bulletin, also used to verify the document-page adapter.
+    pages.setdefault("https://www.crlombardia.it/documenti/33894/comunicato-ufficiale-n-56","Comunicato ufficiale n. 56")
+    links={}
+    failures=[]
+    for u,title in list(pages.items())[:40]:
+        try:
+            found=discover(u)
+            found={p:t for p,t in found.items() if not re.search(r"contatti|privacy|cookie|organigramma",p,re.I)}
+            if not found: failures.append(u)
+            for p,t in found.items():
+                links[p]=title+" · "+t if title else t
+        except requests.RequestException:
+            failures.append(u)
+    if not links or len(pages)==1 or failures:
+        raise ValueError("CR Lombardia: elenco o allegati incompleti (%d pagine, %d PDF, %d errori)"%(len(pages),len(links),len(failures)))
+    return links
+
 def discover_news(url):
     r=fetch(url)
     soup=BeautifulSoup(r.text,"html.parser")
@@ -222,7 +247,7 @@ def main():
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
         try:
-            links=discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
+            links=discover_lombardia(url) if name=="CR Lombardia" else discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
