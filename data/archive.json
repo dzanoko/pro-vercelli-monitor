@@ -4553,48 +4553,168 @@
       "first_seen": "2026-12-04T09:01:55.657681+00:00",
       "relevance": "nessun riferimento rilevato",
       "baseline": false
+    },
+    "https://www.seriec.com/news/dalla-lega": {
+      "source": "Serie C",
+      "title": "News",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "La Serie C e Sky insieme fino al 2031",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news/dai-club": {
+      "source": "Serie C",
+      "title": "Dai Club",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "La Cavese 1919 e la Fondazione Giona ringraziano le Dott.sse Mariachiara Cirillo e Mariangela Cosimato",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/approvato-allunanimita-il-bilancio-di-esercizio": {
+      "source": "Serie C",
+      "title": "APPROVATO ALL’UNANIMITÀ IL BILANCIO DI ESERCIZIO",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "La Serie C e Sky insieme fino al 2031",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/segui-il-nuovo-canale-whatsapp-della-serie-c": {
+      "source": "Serie C",
+      "title": "SEGUI IL NUOVO CANALE WHATSAPP DELLA SERIE C",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Cresce la presenza digital, diventano otto le piattaforme social presidiate",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/la-giornata-internazionale-dei-diritti-delle-persone-con-disabilita": {
+      "source": "Serie C",
+      "title": "LA GIORNATA INTERNAZIONALE DEI DIRITTI DELLE PERSONE CON DISABILITÀ",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Lega Pro e DCP scendono in campo nella 17ª giornata della Serie C",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/giudice-sportivo-16gg-27-30-nov26": {
+      "source": "Serie C",
+      "title": "GIUDICE SPORTIVO 16^ GIORNATA 27-30 NOVEMBRE 2026",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Stagione Sportiva 2026-27",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/design-17-giornata-camp-4-7-dic-2026": {
+      "source": "Serie C",
+      "title": "DESIGNAZIONI ARBITRALI 17^ GIORNATA SERIE C SKY WIFI 4-7 DICEMBRE 2026",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "GIRONE A ALCIONE MILANO - PERGOLETTESE Simone Palmieri Avellino Ludovico Esposito Pescara Alex Scaldaferro Vicenza Michele Pasculli Como FVS: Federico Mezzalira - Varese DESENZANO - CARPI Gabriele Sacchi Macerata Sebastian Petrov Roma 1 Massimiliano Miccoli Bari Alessandro Pizzi Bergamo FVS: Mattia Morotti - Bergamo DOLOMITI BELLUNESI - CITTADELLA Bruno Spina Barletta Gianluca Scardovi Imola Ionut eusebiu Nechita Lecco Giorgio Bozzetto Bergamo FV",
+      "preview_version": 2,
+      "kind": "news",
+      "notification_attempts": 1,
+      "notification_id": "YAKxjajk18Ge",
+      "notification_time": 1796383475,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.seriec.com/news-detail/arrivano-le-panini-weeks-in-serie-c": {
+      "source": "Serie C",
+      "title": "ARRIVANO LE PANINI WEEKS IN SERIE C",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Gli album della nuova collezione Calciatori Panini protagonisti nella 16ª e 17ª giornata",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/giudice-sportivo-15gg-20-23nov26": {
+      "source": "Serie C",
+      "title": "GIUDICE SPORTIVO 15^ GIORNATA 20-23 NOVEMBRE 2026",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Stagione Sportiva 2026-27",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/design-16-giornata-camp-27-30-nov-2026": {
+      "source": "Serie C",
+      "title": "DESIGNAZIONI ARBITRALI 16^ GIORNATA SERIE C SKY WIFI 27-30 NOVEMBRE 2026",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "GIRONE A ALBINOLEFFE - TREVISO Riccardo Dasso Genova Tommaso Mambelli Cesena Paolo Camilli Roma 1 Francesco Aloise Voghera FVS: Edoardo Maria Brunetti - Milano ARZIGNANO VALCHIAMPO - TRENTO Davide Gandino Alessandria Massimiliano Cirillo Roma 1 Alessandro Ceci Frosinone Michele Maccorin Pordenone FVS: Alberto Callovi - San dona' di Piave CARPI - LECCO Simone Gavini Aprilia Giuseppe Fanara Cosenza Angelo Calce Cassino Marco Zini Udine FVS: Marco R",
+      "preview_version": 2,
+      "kind": "news",
+      "notification_attempts": 1,
+      "notification_id": "zgK3DQg76WsI",
+      "notification_time": 1796383476,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.seriec.com/news-detail/design-rec-14-giornata-camp-25-nov-2026": {
+      "source": "Serie C",
+      "title": "DESIGNAZIONI ARBITRALI RECUPERI 14^ GIORNATA SERIE C SKY WIFI 25 NOVEMBRE 2026",
+      "first_seen": "2026-12-04T11:22:59.105184+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Stagione Sportiva 2026-27",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
-      "count": 2,
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
+      "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-04T11:11:36.263942+00:00",
+      "last_check": "2026-12-04T11:22:59.105184+00:00",
       "count": 62,
       "status": "ok"
     }
