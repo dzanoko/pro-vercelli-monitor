@@ -4680,48 +4680,55 @@
       "first_seen": "2026-12-04T14:01:48.584530+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/VARIAZIONI-RATIFICATE-IL-4-DICEMBRE-2026-2.pdf": {
+      "source": "LND Variazioni gare",
+      "title": "VARIAZIONI RATIFICATE IL 4 DICEMBRE 2026",
+      "first_seen": "2026-12-04T15:11:08.404220+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-04T15:01:38.075872+00:00",
+      "last_check": "2026-12-04T15:11:08.404220+00:00",
       "count": 62,
       "status": "ok"
     }
