@@ -12,6 +12,7 @@ SOURCES = {
  "LND Piemonte VDA":"https://piemontevda.lnd.it/comunicati-ufficiali-piemonte-valle-daosta-2026-2027/",
  "LND Variazioni gare":"https://piemontevda.lnd.it/variazioni-gare/",
  "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/",
+ "AIA":"https://www.aia-figc.it/designazioni/",
  "Serie C":"https://www.seriec.com/news"
 }
 session=requests.Session()
@@ -262,13 +263,49 @@ def preview(url,title):
         pass
     return kind+" · riferimento alla Pro Vercelli"
 
+def discover_aia():
+    import hashlib
+    root="https://www.aia-figc.it/designazioni/"
+    links={}
+    queue=[(root+x+"/default.asp","") for x in ("canc","cand","piemonte","lombardia","liguria","emilia","veneto","toscana")]
+    seen=set()
+    while queue and len(seen)<80:
+        url,category=queue.pop(0)
+        if url in seen: continue
+        seen.add(url)
+        try:
+            r=fetch(url)
+            soup=BeautifulSoup(r.text,"html.parser")
+            for a in soup.select("a[href]"):
+                label=" ".join(a.stripped_strings).upper()
+                u=urljoin(r.url,a["href"])
+                if urlsplit(u).netloc!=urlsplit(root).netloc or "/designazioni/" not in urlsplit(u).path: continue
+                cat=next((c for pattern,c in [(r"PRIMAVERA\s*2","Primavera 2"),(r"U17.*LEGA\s*PRO","Under 17"),(r"U16.*LEGA\s*PRO","Under 16"),(r"U15.*LEGA\s*PRO","Under 15"),(r"^SERIE C(?:\s|$)","Serie C")] if re.search(pattern,label)),None)
+                if cat or (category and ("gir.asp" in u or "gare=" in u)):
+                    if u not in seen: queue.append((u,cat or category))
+            if not category: continue
+            for tr in soup.select("tr"):
+                cells=tr.find_all("td",recursive=False)
+                if len(cells)<2 or tr.find("table"): continue
+                line=" | ".join(c.get_text(" ",strip=True) for c in cells)
+                if not re.search(r"PRO\s*VERCELLI",line,re.I) or len(line)>1200: continue
+                if not re.search(r"\d{1,2}[./-]\d{1,2}|\d{1,2}:\d{2}",line): continue
+                key=url
+                key=key.split("#")[0]+"#pv-"+hashlib.sha256((category+line).encode()).hexdigest()[:16]
+                NEWS_META[key]={"relevance":"Pro Vercelli","preview":category+" · "+line,"preview_version":2,"kind":"designation"}
+                links[key]="Designazione AIA – "+category
+        except requests.RequestException as e:
+            print("AIA:",url,str(e),flush=True)
+    if not links: raise ValueError("AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità")
+    return links
+
 def main():
     path=Path("data/archive.json")
     data=json.loads(path.read_text()) if path.exists() else {"documents":{},"sources":{}}
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
         try:
-            links=discover_lombardia(url) if name=="CR Lombardia" else discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
+            links=discover_aia() if name=="AIA" else discover_lombardia(url) if name=="CR Lombardia" else discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
