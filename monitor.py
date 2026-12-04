@@ -56,27 +56,48 @@ def discover_lombardia(url):
         raise ValueError("CR Lombardia: elenco o allegati incompleti (%d pagine, %d PDF, %d errori)"%(len(pages),len(links),len(failures)))
     return links
 
+NEWS_META={}
 def discover_news(url):
     r=fetch(url)
     soup=BeautifulSoup(r.text,"html.parser")
     links={}
-    articles=[]
+    articles={}
     for a in soup.select("a[href]"):
         u=urljoin(r.url,a["href"])
-        if urlsplit(u).scheme not in ("http","https"): continue
-        if urlsplit(u).path.lower().endswith(".pdf"):
-            links[u]=" ".join(a.stripped_strings) or u.rsplit("/",1)[-1]
-        elif urlsplit(u).netloc==urlsplit(url).netloc and "/news-detail/" in urlsplit(u).path:
-            if u not in articles: articles.append(u)
-    for u in articles[:30]:
+        path=urlsplit(u).path
+        if path.lower().endswith(".pdf"):
+            links[u]=" ".join(a.stripped_strings) or path.rsplit("/",1)[-1]
+        elif urlsplit(u).netloc==urlsplit(r.url).netloc and re.search(r"/(?:news-detail|notizie|news)/[^/]+",path):
+            articles[u.split("#")[0].split("?")[0]]=" ".join(a.stripped_strings)
+    if not articles:
+        raise ValueError("Serie C: nessun articolo individuato")
+    for u,label in list(articles.items())[:30]:
         try:
-            links.update(discover(u))
+            page=fetch(u)
+            doc=BeautifulSoup(page.text,"html.parser")
+            h=doc.select_one("h1")
+            og=doc.select_one('meta[property="og:title"]')
+            title=(h.get_text(" ",strip=True) if h else (og.get("content","") if og else label)) or label or urlsplit(u).path.rsplit("/",1)[-1]
+            area=doc.select_one("article") or doc.select_one("main") or doc
+            paragraphs=[p.get_text(" ",strip=True) for p in area.select("p") if p.get_text(strip=True)]
+            body=" ".join(paragraphs)
+            relevant=bool(re.search(r"pro[\s.\-]*vercelli",title+" "+body,re.I))
+            excerpt=next((p for p in paragraphs if re.search(r"pro[\s.\-]*vercelli",p,re.I)),paragraphs[0] if paragraphs else title)
+            NEWS_META[u]={"relevance":"Pro Vercelli" if relevant else "nessun riferimento rilevato","preview":excerpt[:450],"preview_version":2,"kind":"news"}
+            links[u]=title
+            for a in doc.select("a[href]"):
+                p=urljoin(page.url,a["href"])
+                if urlsplit(p).path.lower().endswith(".pdf"):
+                    links[p]=" ".join(a.stripped_strings) or p.rsplit("/",1)[-1]
         except requests.HTTPError as e:
             if e.response is not None and e.response.status_code in (401,403,429): raise
             print("Serie C article:",str(e),flush=True)
         except requests.RequestException as e:
             print("Serie C article:",str(e),flush=True)
+    if not NEWS_META:
+        raise ValueError("Serie C: nessun articolo letto")
     return links
+
 def discover_dynamic(url):
     from playwright.sync_api import sync_playwright
     links={}
@@ -252,7 +273,7 @@ def main():
             initial=not data["sources"].get(name,{}).get("initialized")
             for u,title in links.items():
                 if u not in data["documents"]:
-                    data["documents"][u]={"source":name,"title":title,"first_seen":now,"relevance":inspect(u,title),"baseline":initial}
+                    data["documents"][u]={"source":name,"title":title,"first_seen":now,"baseline":initial,**(NEWS_META[u] if u in NEWS_META else {"relevance":inspect(u,title)})}
             data["sources"][name]={"initialized":True,"last_check":now,"count":len(links),"status":"ok"}
         except Exception as e:
             data["sources"].setdefault(name,{}).update(last_check=now,status=str(e))
