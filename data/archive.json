@@ -4687,48 +4687,55 @@
       "first_seen": "2026-12-04T15:11:08.404220+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:M2JmNmZkODctNjUxOC00:YjMyOWFiYjUtMDcxYy00/c.u.064%20-%20risultati%20gare%20del%2004-12-2026.pdf": {
+      "source": "FIGC SGS",
+      "title": "c.u.064 - risultati gare del 04-12-2026",
+      "first_seen": "2026-12-04T15:41:08.636026+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-04T15:31:18.645995+00:00",
+      "last_check": "2026-12-04T15:41:08.636026+00:00",
       "count": 62,
       "status": "ok"
     }
