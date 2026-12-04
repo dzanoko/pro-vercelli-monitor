@@ -292,7 +292,10 @@ def discover_aia():
                 if not re.search(r"\d{1,2}[./-]\d{1,2}|\d{1,2}:\d{2}",line): continue
                 key=url
                 key=key.split("#")[0]+"#pv-"+hashlib.sha256((category+line).encode()).hexdigest()[:16]
-                NEWS_META[key]={"relevance":"Pro Vercelli","preview":category+" · "+line,"preview_version":2,"kind":"designation"}
+                # Only explicit official feminine role labels; never infer from names.
+                female=sum(bool(re.search(r"\b(?:arbitra|assistente donna|assistente femminile|direttrice di gara|quarto ufficiale donna|quarta ufficiale)\b",c.get_text(" ",strip=True),re.I)) for c in cells)
+                gender_note=("⚠️ Presenza di arbitri donne indicata dalla fonte AIA" if female else "Presenza di arbitri donne: non verificata dalla fonte")
+                NEWS_META[key]={"relevance":"Pro Vercelli","preview":gender_note+" · "+category+" · "+line,"preview_version":2,"kind":"designation"}
                 links[key]="Designazione AIA – "+category
         except requests.RequestException as e:
             print("AIA:",url,str(e),flush=True)
@@ -330,7 +333,7 @@ def main():
             if d.get("baseline") or d.get("notified") or d.get("relevance") != "Pro Vercelli": continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
-                payload={"topic":topic,"title":"PRO VERCELLI - nuovo comunicato" if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
+                payload={"topic":topic,"title":("⚠️ PRO VERCELLI - arbitri donne" if d.get("kind")=="designation" and d.get("preview","").startswith("⚠️") else "PRO VERCELLI - designazione AIA" if d.get("kind")=="designation" else "PRO VERCELLI - nuovo comunicato") if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
                 d["notification_attempts"]=d.get("notification_attempts",0)+1
                 r=requests.post("https://ntfy.sh",json=payload,timeout=15)
                 r.raise_for_status()
