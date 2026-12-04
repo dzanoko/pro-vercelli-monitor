@@ -4694,48 +4694,58 @@
       "first_seen": "2026-12-04T15:41:08.636026+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/thisability-il-progetto-firmato-pergolettese": {
+      "source": "Serie C",
+      "title": "THISABILITY, IL PROGETTO FIRMATO PERGOLETTESE",
+      "first_seen": "2026-12-04T18:01:35.527397+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Lo sport come opportunità di inclusione",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 271,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-04T17:51:36.848889+00:00",
+      "last_check": "2026-12-04T18:01:35.527397+00:00",
       "count": 62,
       "status": "ok"
     }
