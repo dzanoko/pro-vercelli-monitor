@@ -4746,53 +4746,63 @@
       "first_seen": "2026-12-05T13:51:05.201966+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/il-catania-in-campo-per-la-prevenzione": {
+      "source": "Serie C",
+      "title": "IL CATANIA IN CAMPO PER LA PREVENZIONE",
+      "first_seen": "2026-12-05T14:40:59.486387+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Domenica 6 dicembre, all’interno della Tribuna A dello Stadio ‘Massimino’, sarà allestita una postazione dedicata alla promozione degli screening oncologici.",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 273,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "count": 62,
       "status": "ok"
     },
     "AIA": {
-      "last_check": "2026-12-05T14:31:19.378858+00:00",
+      "last_check": "2026-12-05T14:40:59.486387+00:00",
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     }
   }
