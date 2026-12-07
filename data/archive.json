@@ -4785,48 +4785,48 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 19,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 273,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
-      "last_check": "2026-12-07T12:21:51.958093+00:00",
+      "last_check": "2026-12-07T12:31:31.354977+00:00",
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     }
   }
