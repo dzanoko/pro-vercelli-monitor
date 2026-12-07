@@ -4794,53 +4794,84 @@
       "first_seen": "2026-12-07T13:51:13.168098+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Cu_56_piemontevda_7_12_2026.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "Cu_56_piemontevda_7_12_2026",
+      "first_seen": "2026-12-07T14:31:27.926639+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/56REG_VARIAZIONI.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "56REG_VARIAZIONI",
+      "first_seen": "2026-12-07T14:31:27.926639+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/COPPA-ITALIA-CALCIO-5.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "COPPA ITALIA CALCIO 5",
+      "first_seen": "2026-12-07T14:31:27.926639+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/radiocronaca-trento": {
+      "source": "Serie C",
+      "title": "LA RADIOCRONACA IN CUFFIA PER RENDERE IL CALCIO ACCESSIBILE A TUTTI",
+      "first_seen": "2026-12-07T14:31:27.926639+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "In occasione della sfida tra Trento e Renate, disputata domenica 6 dicembre allo Stadio Briamasco...",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
-      "count": 273,
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
+      "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
-      "last_check": "2026-12-07T14:21:02.626298+00:00",
+      "last_check": "2026-12-07T14:31:27.926639+00:00",
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     }
   }
