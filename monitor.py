@@ -289,16 +289,32 @@ def discover_aia():
                 cells=tr.find_all("td",recursive=False)
                 if len(cells)<2: continue
                 line=" | ".join(c.get_text(" ",strip=True) for c in cells)
-                if not re.search(r"PRO\s*VERCELLI",line,re.I) or len(line)>1200: continue
-                heading=" ".join(h.get_text(" ",strip=True) for h in soup.select("h2,h3"))
-                if not re.search(r"giornata|gare del",heading+" "+line,re.I): continue
-                line=heading+" · "+line
-                key=url
-                key=key.split("#")[0]+"#pv-"+hashlib.sha256((category+line).encode()).hexdigest()[:16]
-                # Only explicit official feminine role labels; never infer from names.
-                female=sum(bool(re.search(r"\b(?:arbitra|assistente donna|assistente femminile|direttrice di gara|quarto ufficiale donna|quarta ufficiale)\b",c.get_text(" ",strip=True),re.I)) for c in cells)
-                gender_note=("⚠️ Presenza di arbitri donne indicata dalla fonte AIA" if female else "Presenza di arbitri donne: non verificata dalla fonte")
-                NEWS_META[key]={"relevance":"Pro Vercelli","preview":gender_note+" · "+category+" · "+line,"preview_version":2,"kind":"designation"}
+                values=[c.get_text(" ",strip=True) for c in cells]
+                if len(values)<4 or not any(re.search(r"\bPRO\s+VERCELLI\b",v,re.I) for v in values[:2]): continue
+                if len(line)>1200: continue
+                heading=" ".join(h.get_text(" ",strip=True) for h in soup.select("h1,h2,h3,h4,caption"))
+                # The match row itself is sufficient; headings vary across AIA templates.
+                home=bool(re.search(r"\bPRO\s+VERCELLI\b",values[0],re.I))
+                officials=[]
+                for j in range(2,len(cells)-1,2):
+                    name=values[j]
+                    if not name or name in ("-","–"): continue
+                    cell=cells[j]
+                    evidence=" ".join([name,cell.get("title",""),cell.get("aria-label","")]+[str(x.get("title",""))+" "+str(x.get("alt","")) for x in cell.select("[title],[alt]")])
+                    f=bool(re.search(r"\b(?:arbitra|direttrice di gara|assistente donna|sesso\s*[:=]?\s*F|genere\s*[:=]?\s*femminile)\b",evidence,re.I))
+                    m=bool(re.search(r"\b(?:sesso\s*[:=]?\s*M|genere\s*[:=]?\s*maschile)\b",evidence,re.I))
+                    gender="F" if f and not m else "M" if m and not f else "?"
+                    officials.append((name,values[j+1],gender))
+                if not officials: continue
+                female=sum(g=="F" for _,_,g in officials)
+                male=sum(g=="M" for _,_,g in officials)
+                unknown=sum(g=="?" for _,_,g in officials)
+                note=("⚠️ Presenza di arbitri donne: "+str(female)+" · " if female else "")+f"M: {male} | F: {female} | non verificati: {unknown}"
+                if home and female: note+=" · predisporre spogliatoio"
+                detail="; ".join(f"{n} ({sec}) [{g}]" for n,sec,g in officials)
+                line=values[0]+" – "+values[1]+" · "+detail
+                key=url.split("#")[0]+"#pv-"+hashlib.sha256((category+heading+line).encode()).hexdigest()[:16]
+                NEWS_META[key]={"relevance":"Pro Vercelli","preview":note+" · "+category+" · "+line,"preview_version":2,"kind":"designation"}
                 links[key]="Designazione AIA – "+category
         except requests.RequestException as e:
             print("AIA:",url,str(e),flush=True)
