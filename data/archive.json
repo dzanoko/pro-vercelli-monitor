@@ -4832,54 +4832,176 @@
       "first_seen": "2026-12-07T17:46:57.563234+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.aia-figc.it/designazioni/canc/des.asp?gare=92-0-CZ2-A#pv-cfaf20b452c042c6": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Primavera 2 · PRO VERCELLI – CALCIO PADOVA S.P.A. · Pietro Marinoni Lodi (Davide Bonomo Collegno) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "AiHv6E6nqZlS",
+      "notification_time": 1796757291,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CZ2-A#pv-ebfd58a97ce84028": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Primavera 2 · VENEZIA 1907 S.R.L. – PRO VERCELLI · Federico Bruschi Ferrara (Gianmarco Valenti Palermo) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "SRbJpirvqPlP",
+      "notification_time": 1796757291,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-ALC-A#pv-51917b33dc7ab0e5": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 17",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 17 · VADO FC 1913 – PRO VERCELLI 1892 SRL · Pietro Pollero Savona (Fulvio Romeo Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "QFO1TnU4d9w4",
+      "notification_time": 1796757291,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CLA-A#pv-cbc2250b58dcb64e": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 16 · PRO VERCELLI – REGGIANA 1919 SRL · Francesco Cavallaro Novara (Mirko Giuseppe Cimmarusti Novara) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "p4lgagloJLfI",
+      "notification_time": 1796757291,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-GIC-A#pv-1e2cb4e2267a052a": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 15",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 15 · VADO FC 1913 – PRO VERCELLI · Michele Giacchino Savona (Gianluca Gerace Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "nrWsiWUtK1Ds",
+      "notification_time": 1796757291,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/piemonte/des.asp?gare=1-0-CLA-A#pv-30d00a71f59dd429": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 16 · PRO VERCELLI – REGGIANA 1919 SRL · Francesco Cavallaro Novara (Mirko Giuseppe Cimmarusti Novara) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "njNakxc3aYr3",
+      "notification_time": 1796757292,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/liguria/des.asp?gare=2-0-ALC-A#pv-207cc67775bc59db": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 17",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 17 · VADO FC 1913 – PRO VERCELLI 1892 SRL · Pietro Pollero Savona (Fulvio Romeo Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "sJve7JLqViVr",
+      "notification_time": 1796757292,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/liguria/des.asp?gare=2-0-GIC-A#pv-81e8cfecdcc13c07": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 15",
+      "first_seen": "2026-12-08T19:13:08.611996+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 15 · VADO FC 1913 – PRO VERCELLI · Michele Giacchino Savona (Gianluca Gerace Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "YHPwyFIQDltZ",
+      "notification_time": 1796757292,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
-      "last_check": "2026-12-08T19:01:31.547697+00:00",
-      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
+      "initialized": true,
+      "last_check": "2026-12-08T19:13:08.611996+00:00",
+      "count": 8,
+      "status": "ok"
     }
   }
 }
