@@ -268,6 +268,7 @@ def discover_aia():
     root="https://www.aia-figc.it/designazioni/"
     links={}
     queue=[(root+x+"/default.asp","") for x in ("canc","cand","piemonte","lombardia","liguria","emilia","veneto","toscana")]
+    queue=[(root+"canc/des.asp?gare=92-0-CZ2-A","Primavera 2"),(root+"cand/des.asp?gare=91-0-CZ2-A","Primavera 2")]+queue
     seen=set()
     while queue and len(seen)<80:
         url,category=queue.pop(0)
@@ -286,10 +287,12 @@ def discover_aia():
             if not category: continue
             for tr in soup.select("tr"):
                 cells=tr.find_all("td",recursive=False)
-                if len(cells)<2 or tr.find("table"): continue
+                if len(cells)<2: continue
                 line=" | ".join(c.get_text(" ",strip=True) for c in cells)
                 if not re.search(r"PRO\s*VERCELLI",line,re.I) or len(line)>1200: continue
-                if not re.search(r"\d{1,2}[./-]\d{1,2}|\d{1,2}:\d{2}",line): continue
+                heading=" ".join(h.get_text(" ",strip=True) for h in soup.select("h2,h3"))
+                if not re.search(r"giornata|gare del",heading+" "+line,re.I): continue
+                line=heading+" · "+line
                 key=url
                 key=key.split("#")[0]+"#pv-"+hashlib.sha256((category+line).encode()).hexdigest()[:16]
                 # Only explicit official feminine role labels; never infer from names.
@@ -310,7 +313,7 @@ def main():
         try:
             links=discover_aia() if name=="AIA" else discover_lombardia(url) if name=="CR Lombardia" else discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
-            initial=not data["sources"].get(name,{}).get("initialized")
+            initial=not data["sources"].get(name,{}).get("initialized") and name!="AIA"
             for u,title in links.items():
                 if u not in data["documents"]:
                     data["documents"][u]={"source":name,"title":title,"first_seen":now,"baseline":initial,**(NEWS_META[u] if u in NEWS_META else {"relevance":inspect(u,title)})}
