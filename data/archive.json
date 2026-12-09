@@ -4967,54 +4967,61 @@
       "notification_time": 1796822586,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._51_del_09.12.2026_-_Aggiornamento_numerazioni_maglie_da_gioco_Serie_BKT_2026-2027.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 51 - Nuovo aggiornamento numerazioni maglie da gioco 16a giornata Serie BKT 2026-2027",
+      "first_seen": "2026-12-09T13:51:21.558398+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-09T13:41:03.095878+00:00",
+      "last_check": "2026-12-09T13:51:21.558398+00:00",
       "count": 8,
       "status": "ok"
     }
