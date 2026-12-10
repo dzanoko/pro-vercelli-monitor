@@ -5161,54 +5161,69 @@
       "first_seen": "2026-12-10T14:11:22.914332+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CLA-A#pv-b6d96cd51aafeffd": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-10T14:31:35.656771+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 16 · ALBINOLEFFE S.R.L. – PRO VERCELLI · Riccardo Belbruti Bergamo (Francesco Di Nuzzo Brescia) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "5JyW727oFfwW",
+      "notification_time": 1796913190,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T14:22:16.047471+00:00",
+      "last_check": "2026-12-10T14:31:35.656771+00:00",
       "count": 8,
       "status": "ok"
     }
