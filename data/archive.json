@@ -5084,54 +5084,61 @@
       "notification_time": 1796887361,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.72_Assemblea_16_dicembre.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.72 Assemblea ordinaria Lega Serie B 16 dicembre 2026",
+      "first_seen": "2026-12-10T12:51:04.516707+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T12:41:07.205797+00:00",
+      "last_check": "2026-12-10T12:51:04.516707+00:00",
       "count": 8,
       "status": "ok"
     }
