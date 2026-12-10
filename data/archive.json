@@ -5009,54 +5009,129 @@
       "notification_time": 1796831631,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CZ2-A#pv-431571315d5e9a72": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-10T07:21:06.044653+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Primavera 2 · PRO VERCELLI – CALCIO PADOVA S.P.A. · Pietro Marinoni Lodi (Davide Bonomo Collegno) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "ZOvIfpvkhrYa",
+      "notification_time": 1796887361,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-ALC-A-12#pv-40e9bfe6f282609c": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 17",
+      "first_seen": "2026-12-10T07:21:06.044653+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 17 · VADO FC 1913 – PRO VERCELLI 1892 SRL · Pietro Pollero Savona (Fulvio Romeo Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "2L3ACPVsTKbU",
+      "notification_time": 1796887361,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CLA-A#pv-e983b95e230f25c5": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-10T07:21:06.044653+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 16 · ALBINOLEFFE S.R.L. – PRO VERCELLI · Riccardo Belbruti Bergamo (Federico Maria Benvenuti Milano) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "B0RqXaKloJy1",
+      "notification_time": 1796887361,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-GIC-A-12#pv-8133d34e62706b27": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 15",
+      "first_seen": "2026-12-10T07:21:06.044653+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 15 · VADO FC 1913 – PRO VERCELLI · Michele Giacchino Savona (Gianluca Gerace Savona) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "UkmhFpzgXPZx",
+      "notification_time": 1796887361,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/lombardia/des.asp?gare=3-0-CLA-A#pv-3b19989765fc61d4": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-10T07:21:06.044653+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 16 · ALBINOLEFFE S.R.L. – PRO VERCELLI · Riccardo Belbruti Bergamo (Federico Maria Benvenuti Milano) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "CTLzacFsfawv",
+      "notification_time": 1796887361,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 210,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T07:11:02.595440+00:00",
+      "last_check": "2026-12-10T07:21:06.044653+00:00",
       "count": 8,
       "status": "ok"
     }
