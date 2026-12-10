@@ -5191,54 +5191,166 @@
       "notification_time": 1796913776,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Cu_57_piemontevda_10_12_2026.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "Cu_57_piemontevda_10_12_2026",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "kZAPMIqDRpd7",
+      "notification_time": 1796917513,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/57REG_VARIAZIONI.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "57REG_VARIAZIONI",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "CVBAsF0hTEvB",
+      "notification_time": 1796917513,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/57REG_RECUPERI.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "57REG_RECUPERI",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CALENDARIO-GARE-SABATO-19-E-DOMEN-ICA-20-DICEMBRE-2026.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CALENDARIO GARE SABATO 19 E DOMEN ICA 20 DICEMBRE 2026",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Programmazione delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "o2JrO2L0Z1Qy",
+      "notification_time": 1796917513,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/COPPA-ITALIA-CALCIO-FEMMINILE.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "COPPA ITALIA CALCIO FEMMINILE",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "wGj4GZB4bGVY",
+      "notification_time": 1796917514,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/COPPA-UNDER-15-CALCIO-A-5.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "COPPA UNDER 15 CALCIO A 5",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CIRCOLARE-23-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CIRCOLARE 23 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CIRCOLARE-24-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CIRCOLARE 24 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CIRCOLARE-25-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CIRCOLARE 25 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CU-203-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CU 203 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CU-204-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CU 204 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/CU-210-LND.pdf": {
+      "source": "LND Piemonte VDA",
+      "title": "CU 210 LND",
+      "first_seen": "2026-12-10T15:41:10.614552+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
-      "count": 276,
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
+      "count": 288,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T15:11:25.102777+00:00",
+      "last_check": "2026-12-10T15:41:10.614552+00:00",
       "count": 8,
       "status": "ok"
     }
