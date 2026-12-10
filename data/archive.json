@@ -5140,54 +5140,68 @@
       "first_seen": "2026-12-10T13:11:09.744908+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.76_Giudice_sportivo_11a_giornata_Primavera_2_Cisalfa_sport.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.76 Giudice sportivo 11a giornata Primavera 2 Cisalfa sport",
+      "first_seen": "2026-12-10T14:01:53.353053+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Giudice sportivo: provvedimenti e risultati · Venezia – Pro Vercelli 6-2",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "67mB5xbqUo59",
+      "notification_time": 1796911415,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T13:51:12.185755+00:00",
+      "last_check": "2026-12-10T14:01:53.353053+00:00",
       "count": 8,
       "status": "ok"
     }
