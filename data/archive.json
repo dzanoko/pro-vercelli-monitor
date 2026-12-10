@@ -5154,56 +5154,63 @@
       "notification_time": 1796911415,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.77_Giudice_sportivo_16a_giornata_Serie_BKT.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.77 Giudice sportivo 16a giornata Serie BKT",
+      "first_seen": "2026-12-10T14:11:22.914332+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 276,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 63,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-10T14:01:53.353053+00:00",
+      "last_check": "2026-12-10T14:11:22.914332+00:00",
       "count": 8,
-      "status": "ok"
+      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     }
   }
 }
