@@ -5421,56 +5421,162 @@
       "first_seen": "2026-12-11T10:11:13.883749+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/rappresentativa-serie-c": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "LA RAPPRESENTATIVA DI SERIE C A COVERCIANO",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Dall' 8 al 10 dicembre in campo Under 17, 16 e 15",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/secondo-stage-per-le-rappresentative-di-serie-c-i-convocati": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "SECONDO STAGE PER LE RAPPRESENTATIVE DI SERIE C: I CONVOCATI",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Mercoledì 11 e giovedì 12 si gioca a Pomigliano d’Arco.",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/rappresentative-di-serie-c-si-riparte": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "RAPPRESENTATIVE DI SERIE C, SI RIPARTE",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Portieri: Crespi Tommaso ( Pergolettese ), Ferri Simone ( Lecco ), Giglione Andrea ( Ospitaletto ), Martini Alessandro ( Treviso ); difensori: Apostoli Federico ( Lumezzane ), Bergamaschi Jacopo ( Ospitaletto ), Corcelli Tobia ( Desenzano ), De Lazzari Nicola ( Cittadella ), De Martino Saverio Maria ( Novara ), De Vettor Simone ( Dolomiti Bellunesi ), Fronza Emilio Luigi ( Trento ), Gorla Christian ( Novara ), Govetto Michele ( Alcione Milano ), ",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/riconoscimenti-per-i-migliori-giovani-delle-rappresentative": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "RICONOSCIMENTI PER I MIGLIORI GIOVANI DELLE RAPPRESENTATIVE",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "La Serie C premia i giovani talenti che si sono distinti in stagione",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/a-coverciano-doppio-impegno-per-la-rappresentativa": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "PAREGGIO DELL'UNDER 15 DI SERIE C CON IL PISA",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Firenze, 27 maggio 2026. Un pareggio ed una sconfitta per le Rappresentative Under 15 e Under 16 di Serie C nei test amichevoli con i pari età del Pis...",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/rappresentativa-di-c-in-campo-contro-il-pisa-coverciano": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "DOPPIO IMPEGNO CON IL PISA PER LE GIOVANILI DELLA SERIE C",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Under 15 Portieri: Leonardo Arrigoni (Albinoleffe), Tomamso Fiscato (Dolomiti Bellunesi) Difensori: Alessandro Rossi (Vicenza), Leonardo Di Mauro (Siracusa), Francesco Stocchero (Cittadella), Riccardo Cappellin (Dolomiti Bellunesi), Paolo Tassinari (Ravenna), Alessio Amadei (Giana Erminio), Salvador Sarracino (Benevento), Riccardo Pol (Dolomiti Bellunesi) Centrocampisti: Giosuè Rampazzo (Vicenza), Matteo Turci (Forlì), Matteo Tolettini (Trento), ",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/rappresentativa-serie-c-a-napoli": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "LA RAPPRESENTATIVA UNDER 16 CON IL NAPOLI",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "I giovani di Arrigoni erano impegnati in Campania",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/lunder-16-di-serie-c-gioca-napoli": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "L'UNDER 16 DI SERIE C GIOCA A NAPOLI",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Amichevole contro i pari età azzurri il 6 maggio",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/under-15-e-under-16-di-serie-c-impegnate-roma": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "UNDER 15 E UNDER 16 DI SERIE C IMPEGNATE A ROMA",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Firenze, 20 aprile. Un doppio impegno di spessore attende le formazioni Under 15 e Under 16 della Serie C, che hanno ben figurato nel corso dell'anno...",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/news-detail/gli-under-17-di-serie-c-al-torneo-maggioni-righi": {
+      "source": "Rappresentativa Lega Pro",
+      "title": "GLI UNDER 17 DI SERIE C AL TORNEO “MAGGIONI-RIGHI”",
+      "first_seen": "2026-12-11T10:41:03.404078+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Portieri: Ludovico Tato’ (Vis Pesaro), Filippo Lavezzi (Pergolettese) Difensori : Filippo Diamanti (Ascoli), Andrea Cannavò (U.Brescia), Francesco Ferrarese (Salernitana), Stefano Iacobucci (Pineto), Mohamed Jerradi (Benevento) Centrocampisti: Andrea Isgrò (Albinoleffe), Filippo Amantini (Gubbio), Rosario Lombardo (Trapani), Rosario Casalini (Sorrento), Patrick Quaglino (Pro Vercelli), Mattia Fontana (Vicenza), Mattia Balzan (Vicenza), Manuel Gla",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 288,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 64,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-11T10:31:45.321464+00:00",
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
       "count": 8,
-      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
+      "status": "ok"
+    },
+    "Rappresentativa Lega Pro": {
+      "initialized": true,
+      "last_check": "2026-12-11T10:41:03.404078+00:00",
+      "count": 10,
+      "status": "ok"
     }
   }
 }
