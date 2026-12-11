@@ -5542,60 +5542,70 @@
       "first_seen": "2026-12-11T14:51:09.686226+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-trenitalia": {
+      "source": "Serie C",
+      "title": "LE SEMIFINALI DELLA COPPA ITALIA SERIE C REGIONALE DI TRENITALIA",
+      "first_seen": "2026-12-11T15:31:34.013588+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Mister Semplici ha sorteggiati gli abbinamenti in diretta su Sky Sport",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
-      "count": 12,
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 288,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 64,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-11T15:26:31.169413+00:00",
+      "last_check": "2026-12-11T15:31:34.013588+00:00",
       "count": 10,
       "status": "ok"
     }
