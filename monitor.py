@@ -13,6 +13,7 @@ SOURCES = {
  "LND Variazioni gare":"https://piemontevda.lnd.it/variazioni-gare/",
  "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/",
  "AIA":"https://www.aia-figc.it/designazioni/",
+ "Rappresentativa Lega Pro":"https://www.seriec.com/rappresentativa",
  "Serie C":"https://www.seriec.com/news"
 }
 session=requests.Session()
@@ -58,7 +59,7 @@ def discover_lombardia(url):
     return links
 
 NEWS_META={}
-def discover_news(url):
+def discover_news(url, rappresentativa=False):
     r=fetch(url)
     soup=BeautifulSoup(r.text,"html.parser")
     links={}
@@ -66,9 +67,9 @@ def discover_news(url):
     for a in soup.select("a[href]"):
         u=urljoin(r.url,a["href"])
         path=urlsplit(u).path
-        if path.lower().endswith(".pdf"):
+        if path.lower().endswith(".pdf") and not rappresentativa:
             links[u]=" ".join(a.stripped_strings) or path.rsplit("/",1)[-1]
-        elif urlsplit(u).netloc==urlsplit(r.url).netloc and re.search(r"/(?:news-detail|notizie|news)/[^/]+",path):
+        elif urlsplit(u).netloc==urlsplit(r.url).netloc and re.search(r"/(?:news-detail|notizie|news)/[^/]+",path) and (not rappresentativa or "/news-detail/" in path):
             articles[u.split("#")[0].split("?")[0]]=" ".join(a.stripped_strings)
     if not articles:
         raise ValueError("Serie C: nessun articolo individuato")
@@ -95,7 +96,7 @@ def discover_news(url):
             print("Serie C article:",str(e),flush=True)
         except requests.RequestException as e:
             print("Serie C article:",str(e),flush=True)
-    if not NEWS_META:
+    if not any(u in NEWS_META for u in articles):
         raise ValueError("Serie C: nessun articolo letto")
     return links
 
@@ -327,7 +328,7 @@ def main():
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for name,url in SOURCES.items():
         try:
-            links=discover_aia() if name=="AIA" else discover_lombardia(url) if name=="CR Lombardia" else discover_news(url) if name=="Serie C" else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
+            links=discover_aia() if name=="AIA" else discover_lombardia(url) if name=="CR Lombardia" else discover_news(url, name=="Rappresentativa Lega Pro") if name in ("Serie C","Rappresentativa Lega Pro") else discover_lnd(url) if name=="LND Vercelli" else discover_regional(url, name=="LND Variazioni gare") if name in ("LND Piemonte VDA","LND Variazioni gare") else discover(url)
             if not links: raise ValueError("Nessun PDF diretto individuato: adattatore da verificare")
             initial=not data["sources"].get(name,{}).get("initialized") and name!="AIA"
             for u,title in links.items():
@@ -349,10 +350,10 @@ def main():
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
-            if d.get("baseline") or d.get("notified") or d.get("relevance") != "Pro Vercelli": continue
+            if d.get("baseline") or d.get("notified") or (d.get("relevance") != "Pro Vercelli" and d.get("source")!="Rappresentativa Lega Pro"): continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
-                payload={"topic":topic,"title":("⚠️ PRO VERCELLI - arbitri donne" if d.get("kind")=="designation" and d.get("preview","").startswith("⚠️") else "PRO VERCELLI - designazione AIA" if d.get("kind")=="designation" else "PRO VERCELLI - nuovo comunicato") if priority else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
+                payload={"topic":topic,"title":("⚠️ PRO VERCELLI - arbitri donne" if d.get("kind")=="designation" and d.get("preview","").startswith("⚠️") else "PRO VERCELLI - designazione AIA" if d.get("kind")=="designation" else "PRO VERCELLI - nuovo comunicato") if priority and d.get("source")!="Rappresentativa Lega Pro" else "LEGA PRO - Rappresentativa" if d.get("source")=="Rappresentativa Lega Pro" else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
                 d["notification_attempts"]=d.get("notification_attempts",0)+1
                 r=requests.post("https://ntfy.sh",json=payload,timeout=15)
                 r.raise_for_status()
