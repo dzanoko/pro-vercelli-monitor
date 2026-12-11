@@ -5535,60 +5535,67 @@
       "first_seen": "2026-12-11T14:41:05.896659+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/C.U._LNPB_n._78__-_Idoneita_psicofisica_D_Andrea.pdf": {
+      "source": "Lega B",
+      "title": "Idoneità psicofisica D'Andrea",
+      "first_seen": "2026-12-11T14:51:09.686226+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 288,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 64,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-11T14:41:05.896659+00:00",
+      "last_check": "2026-12-11T14:51:09.686226+00:00",
       "count": 10,
       "status": "ok"
     }
