@@ -5552,60 +5552,67 @@
       "preview": "Mister Semplici ha sorteggiati gli abbinamenti in diretta su Sky Sport",
       "preview_version": 2,
       "kind": "news"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._52_dell11.12.2026_-_Aggiornamento_numerazioni_maglie_da_gioco_Serie_BKT_2026-2027.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 52 - Aggiornamento numerazioni maglie da gioco 17a giornata Serie BKT 2026-2027",
+      "first_seen": "2026-12-11T15:44:58.179548+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 288,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 64,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-11T15:31:34.013588+00:00",
+      "last_check": "2026-12-11T15:44:58.179548+00:00",
       "count": 10,
       "status": "ok"
     }
