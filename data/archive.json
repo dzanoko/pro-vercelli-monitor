@@ -5625,60 +5625,67 @@
       "preview": "Domenica 20 dicembre, per la prima volta nella storia dello sport bresciano, le quattro società si sfideranno nella stessa giornata.",
       "preview_version": 2,
       "kind": "news"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._54_del_14.12.2026_-_Bedin_da_domani_tempo_di_riforme.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 54 - Bedin: Da domani tempo di riforme",
+      "first_seen": "2026-12-14T14:41:27.514710+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-14T14:31:31.749334+00:00",
+      "last_check": "2026-12-14T14:41:27.514710+00:00",
       "count": 10,
       "status": "ok"
     }
