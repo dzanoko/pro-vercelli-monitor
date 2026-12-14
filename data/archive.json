@@ -5615,60 +5615,70 @@
       "first_seen": "2026-12-14T14:01:43.884029+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/calcio-e-basket-uniti-in-una-storica-giornata-di-sport-brescia-e-lumezzane-nasce-il-superderby": {
+      "source": "Serie C",
+      "title": "CALCIO E BASKET UNITI IN UNA STORICA GIORNATA DI SPORT: BRESCIA E LUMEZZANE, NASCE IL SUPERDERBY",
+      "first_seen": "2026-12-14T14:21:31.596937+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Domenica 20 dicembre, per la prima volta nella storia dello sport bresciano, le quattro società si sfideranno nella stessa giornata.",
+      "preview_version": 2,
+      "kind": "news"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 215,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-14T14:16:53.223572+00:00",
+      "last_check": "2026-12-14T14:21:31.596937+00:00",
       "count": 10,
       "status": "ok"
     }
