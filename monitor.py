@@ -7,6 +7,8 @@ from pypdf import PdfReader
 
 SOURCES = {
  "Lega B":"https://www.legab.it/documentazione",
+ "FIGC Federazione":"https://www.figc.it/it/federazione/comunicati-ufficiali",
+ "FIGC TFN":"https://www.figc.it/it/federazione/giustizia-sportiva/provvedimenti/tribunale-federale-nazionale",
  "FIGC SGS":"https://www.figc.it/it/giovani/norme/comunicati",
  "CR Lombardia":"https://www.crlombardia.it/comunicati?content_category_value_id=27&delegazioni%5B%5D=12",
  "LND Piemonte VDA":"https://piemontevda.lnd.it/comunicati-ufficiali-piemonte-valle-daosta-2026-2027/",
@@ -350,7 +352,7 @@ def main():
     topic=os.environ.get("NTFY_TOPIC","").strip()
     if topic and re.fullmatch(r"[A-Za-z0-9_-]{24,64}",topic):
         for u,d in data["documents"].items():
-            if d.get("baseline") or d.get("notified") or (d.get("relevance") != "Pro Vercelli" and d.get("source")!="Rappresentativa Lega Pro"): continue
+            if d.get("baseline") or d.get("notified") or (d.get("relevance") != "Pro Vercelli" and d.get("source")!="Rappresentativa Lega Pro" and not (d.get("source")=="FIGC Federazione" and re.search(r"\bN[.\s]*O[.\s]*I[.\s]*F\b",d["title"]+" "+u,re.I))): continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
                 payload={"topic":topic,"title":("⚠️ PRO VERCELLI - arbitri donne" if d.get("kind")=="designation" and d.get("preview","").startswith("⚠️") else "PRO VERCELLI - designazione AIA" if d.get("kind")=="designation" else "PRO VERCELLI - nuovo comunicato") if priority and d.get("source")!="Rappresentativa Lega Pro" else "LEGA PRO - Rappresentativa" if d.get("source")=="Rappresentativa Lega Pro" else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+u,"click":u}
