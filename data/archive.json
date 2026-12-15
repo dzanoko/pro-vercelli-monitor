@@ -5937,72 +5937,87 @@
       "first_seen": "2026-12-15T13:01:42.441852+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/design-19-giornata-camp-18-20-dic-2026": {
+      "source": "Serie C",
+      "title": "DESIGNAZIONI ARBITRALI 19^ GIORNATA SERIE C SKY WIFI 18-20 DICEMBRE 2026",
+      "first_seen": "2026-12-15T13:11:26.394780+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "GIRONE A ALCIONE MILANO - JUVENTUS NEXT GEN Cataldo Zito Rossano Michele Nappi Latina Cristian Robilotta Sala Consilina Marco Zini Udine FVS: Giuseppe Daghetta - Lecco DESENZANO - CITTADELLA Mattia Nigro Prato Filippo Pignatelli Viareggio Luigi Ingenito Piombino Marco Costa Busto Arsizio FVS: Manuel Cavalli - Bergamo DOLOMITI BELLUNESI - PERGOLETTESE Cosimo Papi Prato Daniele De Chirico Molfetta Davide Fedele Lecce Andrea Migliorini Verona FVS: D",
+      "preview_version": 2,
+      "kind": "news",
+      "notification_attempts": 1,
+      "notification_id": "Uxodke6kAA2v",
+      "notification_time": 1797340381,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 8,
-      "status": "ok"
+      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-15T13:01:42.441852+00:00",
+      "last_check": "2026-12-15T13:11:26.394780+00:00",
       "count": 9,
       "status": "ok"
     }
