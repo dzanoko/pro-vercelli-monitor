@@ -5874,72 +5874,114 @@
       "first_seen": "2026-12-15T11:51:16.580266+00:00",
       "baseline": true,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ODNlMTFiNzQtY2RmOS00:MzU1MzcxZDgtNDk1MS00/Sez.%20Disciplinare%20Dispositivo%20n.%20107%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 107 del 15.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NjExZmM0ZTgtZWE1Yi00:MWRlYWRiNTItOGUwOC00/Sez.%20Disciplinare%20Dispositivo%20n.%20105%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 105 del 15.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MzEwYWQ2ZWMtN2E1MS00:YWRhOTA3NzQtMTFmNy00/Sez.%20Disciplinare%20Ordinanza%20n.%2027%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 27 del 15.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MTRhMmJiNGUtYTU0Zi00:Y2JkYjZmN2QtZjY1ZC00/Sez.%20Disciplinare%20Dispositivo%20n.%20108%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 108 del 15.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MGNkMzI2NjYtNGVjNi00:OGFkNDJjYTgtMzNkOS00/Sez.%20Disciplinare%20Decisione%20n.%20129%20del%2011.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 129 del 11.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YjRhYWMyNjAtMTYyMy00:MThjNmY3NTMtZmNmNi00/Sez.%20Disciplinare%20Decisione%20n.%20131%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 131 del 15.12.2026",
+      "first_seen": "2026-12-15T12:51:25.572383+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 8,
-      "status": "ok"
+      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-15T12:41:08.051484+00:00",
+      "last_check": "2026-12-15T12:51:25.572383+00:00",
       "count": 9,
       "status": "ok"
     }
