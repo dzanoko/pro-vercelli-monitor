@@ -5952,72 +5952,79 @@
       "notification_time": 1797340381,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://files.figc.it/version/c:NjY1YjkxMzgtMGNmNS00:ZDA4ODFmY2QtZGU0My00/Sez.%20Disciplinare%20Decisione%20n.%20129%20del%2015.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 129 del 15.12.2026",
+      "first_seen": "2026-12-15T14:11:05.837743+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-15T14:01:38.925272+00:00",
+      "last_check": "2026-12-15T14:11:05.837743+00:00",
       "count": 9,
       "status": "ok"
     }
