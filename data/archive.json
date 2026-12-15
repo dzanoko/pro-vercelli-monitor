@@ -5983,72 +5983,93 @@
       "notification_time": 1797349394,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/Cu80.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.80 - Giudice Sportivo 12a giornata Primavera 2 Cisalfa Sport",
+      "first_seen": "2026-12-15T15:51:18.571120+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Giudice sportivo: provvedimenti e risultati · Pro Vercelli – Padova 1-1",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "c4XJzmHwa0Ap",
+      "notification_time": 1797349983,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/Cu79.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n. 79 - Giudice Sportivo 17a giornata Serie BKT",
+      "first_seen": "2026-12-15T15:51:18.571120+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 12,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-15T15:41:28.048358+00:00",
+      "last_check": "2026-12-15T15:51:18.571120+00:00",
       "count": 9,
       "status": "ok"
     }
