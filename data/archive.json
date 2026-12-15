@@ -5741,61 +5741,206 @@
       "notification_time": 1797334389,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://files.figc.it/version/c:NmQ0NzdmM2QtMjY0Yy00:ZDE5NWY1OTEtOGM0NS00/323%20-%20ART%20126%20CGS%20-%20PERCASSI.pdf": {
+      "source": "FIGC Federazione",
+      "title": "323 - ART 126 CGS - PERCASSI",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NjVmZWZlMzctMjkzZi00:OGRkZjY5ZTctY2U2OC00/322%20-%20ART%20126%20CGS%20-%20DOS%20SANTOS%20MOURA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "322 - ART 126 CGS - DOS SANTOS MOURA",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:Njk2YTEzMWMtODQ1Zi00:ZjQ1OWU5ZGYtZjdjMS00/321%20-%20ART%20126%20CGS%20-%20FONTANIELLO%20-%20SUPINO%20-%20GALLO%20-%20ASD%20POL.%20SPORTING%20MONDRAGONE.pdf": {
+      "source": "FIGC Federazione",
+      "title": "321 - ART 126 CGS - FONTANIELLO - SUPINO - GALLO - ASD POL. SPORTING MONDRAGONE",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MTljODYyOTMtMzM5MC00:MDEwNzU0Y2ItMzYwMS00/320%20-%20ART%20126%20CGS%20-%20BUCCI%20-%20DELLANTONIO%20-%20LACRIOLA%20-%20US%20DOLOMITICA%20ASD.pdf": {
+      "source": "FIGC Federazione",
+      "title": "320 - ART 126 CGS - BUCCI - DELLANTONIO - LACRIOLA - US DOLOMITICA ASD",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YmFlYTBjM2EtMGJiZi00:OWMzN2JhMDYtYThmMi00/319%20-%20ART%20126%20CGS%20-%20OTTONE%20-%20PARDINI.pdf": {
+      "source": "FIGC Federazione",
+      "title": "319 - ART 126 CGS - OTTONE - PARDINI",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ODAyNTE3MTctMjM5Ny00:M2JkZGMzZDgtMGY2OC00/318%20-%20ART%20126%20CGS%20-%20MADAFFARI%20%20-%20%20ASD%20CESANO%20BOSCONE%20IDROSTAR.pdf": {
+      "source": "FIGC Federazione",
+      "title": "318 - ART 126 CGS - MADAFFARI  -  ASD CESANO BOSCONE IDROSTAR",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MzAzZmUwZTAtYmViOS00:M2Q1OGEzZWItNTc4NC00/317%20-%20ART%20126%20CGS%20-%20MAIR.pdf": {
+      "source": "FIGC Federazione",
+      "title": "317 - ART 126 CGS - MAIR",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MDljZDc1OGYtMzFhMS00:NzA1NjNlY2YtYTU1NC00/316%20-%20ART%20126%20CGS%20-%20FORTUNA%20-%20ASD%20USA%20FERMO%202001.pdf": {
+      "source": "FIGC Federazione",
+      "title": "316 - ART 126 CGS - FORTUNA - ASD USA FERMO 2001",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:OWZhNzRmN2QtODliYS00:MTdmZGRiZDAtNDg2ZS00/315%20-%20ART%20126%20CGS%20-%20SORRENTINO%20-%20ZIZZA%20-%20DE%20SIMONE%20-%20ASD%20ATLETICO%20BONITO.pdf": {
+      "source": "FIGC Federazione",
+      "title": "315 - ART 126 CGS - SORRENTINO - ZIZZA - DE SIMONE - ASD ATLETICO BONITO",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MTFkZTgwOWItYjM2Ni00:ODBlMjU4ZTItNmY1Ni00/314%20-%20ART%20126%20CGS%20-%20RUSSO%20-%20SC%20PATERNICUM.pdf": {
+      "source": "FIGC Federazione",
+      "title": "314 - ART 126 CGS - RUSSO - SC PATERNICUM",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YjRlNTg4OWYtMTNkYS00:ZjA0ZmUzMzUtMDUzYi00/Sez.%20Vertenze%20Economiche%20Decisione%20n.%202088%20del%2014.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Vertenze Economiche Decisione n. 2088 del 14.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZWUzNGU0ODgtYmJjYi00:YzQ1MjFjMWItNzM5NS00/Sez.%20Vertenze%20Economiche%20Decisione%20n.%202090%20del%2014.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Vertenze Economiche Decisione n. 2090 del 14.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YWY4ZDhmYjktNTMxZS00:ZDg2ZWUxZGMtZDU3ZC00/Sez.%20Vertenze%20Economiche%20Decisione%20n.%202086%20del%2014.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Vertenze Economiche Decisione n. 2086 del 14.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MjBiODcyNjAtNWNiZi00:MDkyYzNmMzktMWMzZS00/Sez.%20Vertenze%20Economiche%20Decisione%20n.%202089%20del%2014.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Vertenze Economiche Decisione n. 2089 del 14.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MzcwNDUxMjctMGVkMC00:ZDU4MmU3MGEtODlmNC00/Sez.%20Vertenze%20Economiche%20Decisione%20n.%202087%20del%2014.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Vertenze Economiche Decisione n. 2087 del 14.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MDBmYWM1NGEtMDA3OC00:M2ZiMGVkMDUtNzYwYy00/Sez.%20Disciplinare%20Decisione%20n.%20128%20del%2011.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 128 del 11.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NTk4NWUxNWYtODY4NC00:MTA5OTZkYjUtYmJjMC00/Sez.%20Disciplinare%20Decisione%20n.%20127%20del%2011.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 127 del 11.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ODFhNDRlNzctYzE4Ni00:NWE5ZDM0MWMtMTU0Yy00/Sez.%20Tesseramenti%20Dispositivo%20n.%206%20del%2011.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Tesseramenti Dispositivo n. 6 del 11.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZGY3OWUwNzgtMzI0NC00:ZTNmNWJkMDAtY2E5Zi00/Sez.%20Tesseramenti%20Ordinanza%20n.%203%20del%2011.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Tesseramenti Ordinanza n. 3 del 11.12.2026",
+      "first_seen": "2026-12-15T11:51:16.580266+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T11:31:25.750792+00:00",
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
       "count": 10,
+      "status": "ok"
+    },
+    "FIGC Federazione": {
+      "initialized": true,
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
+      "count": 10,
+      "status": "ok"
+    },
+    "FIGC TFN": {
+      "initialized": true,
+      "last_check": "2026-12-15T11:51:16.580266+00:00",
+      "count": 9,
       "status": "ok"
     }
   }
