@@ -5726,60 +5726,75 @@
       "first_seen": "2026-12-15T10:21:06.955459+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.aia-figc.it/designazioni/canc/des.asp?gare=92-0-CZ2-A#pv-58ac30708697acd8": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-15T11:31:25.750792+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Primavera 2 · UNION BRESCIA – PRO VERCELLI · Mauro Gjini Vicenza (Luca Zanibelli Brescia) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "6WxBULdh67y9",
+      "notification_time": 1797334389,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 11,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-15T11:21:06.703121+00:00",
+      "last_check": "2026-12-15T11:31:25.750792+00:00",
       "count": 10,
       "status": "ok"
     }
