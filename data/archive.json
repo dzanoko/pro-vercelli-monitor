@@ -6053,72 +6053,96 @@
       "first_seen": "2026-12-16T16:21:08.966056+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/programmazione-gare-2026-27": {
+      "source": "Serie C",
+      "title": "PROGRAMMAZIONE GARE STAGIONE SPORTIVA 2026-2027",
+      "first_seen": "2026-12-16T16:31:43.311571+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato",
+      "preview": "Stagione Sportiva 2026-27",
+      "preview_version": 2,
+      "kind": "news"
+    },
+    "https://www.seriec.com/storage/app/media//comunicati/2026-2027/Campionato/2627-81DIV.pdf": {
+      "source": "Serie C",
+      "title": "Comunicato n. 81DIV",
+      "first_seen": "2026-12-16T16:31:43.311571+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · Pro Vercelli – Trento",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "OBVDdAwh2uVr",
+      "notification_time": 1797438822,
+      "notified": true,
+      "notification_status": "cache_confirmed"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
-      "count": 12,
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
+      "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 8,
-      "status": "ok"
+      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-16T16:21:08.966056+00:00",
+      "last_check": "2026-12-16T16:31:43.311571+00:00",
       "count": 9,
       "status": "ok"
     }
