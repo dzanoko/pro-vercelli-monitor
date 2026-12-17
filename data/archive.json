@@ -6554,7 +6554,9 @@
       "title": "CFT_PIEMONTEVDA_NOVARELLO_04052026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_04052026.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6575,7 +6577,9 @@
       "title": "CFT_PIEMONTEVDA_NOVARELLO_27042026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_27042026.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6617,14 +6621,18 @@
       "title": "ESTRATTO_CONVOCAZIONI 14_aprile_2026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CFT_PIEMONTEVDA_NOVARELLO_13042026.pdf": {
       "source": "LND Convocazioni CFT",
       "title": "CFT_PIEMONTEVDA_NOVARELLO_13042026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CST_PIEMONTEVDA_LEINI_16042026.pdf": {
       "source": "LND Convocazioni CFT",
@@ -7024,78 +7032,106 @@
       "first_seen": "2026-12-17T15:11:20.891179+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZGYwMjJhOGQtMTRmOC00:MjAwMzE3YzItNWQ2NS00/Sez.%20Disciplinare%20Decisione%20n.%20136%20del%2017.12.2026%20-%20Errata%20corrige.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 136 del 17.12.2026 - Errata corrige",
+      "first_seen": "2026-12-17T15:21:16.044653+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZjljNzMzNjctNzNmNi00:MzQwYWY4OWMtNDhkMy00/Sez.%20Disciplinare%20Decisione%20n.%20134%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 134 del 17.12.2026",
+      "first_seen": "2026-12-17T15:21:16.044653+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YjQyMzU2NTMtNzAzNC00:M2ZiYzU2NTktOThjNi00/Sez.%20Disciplinare%20Decisione%20n.%20133%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Decisione n. 133 del 17.12.2026",
+      "first_seen": "2026-12-17T15:21:16.044653+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:OGU3NDVhZmItYTUxNi00:ZDljODg0MTctNzU3ZC00/Sez.%20Disciplinare%20Dispositivo%20n.%20112%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 112 del 17.12.2026",
+      "first_seen": "2026-12-17T15:21:16.044653+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 1,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-17T15:11:20.891179+00:00",
+      "last_check": "2026-12-17T15:21:16.044653+00:00",
       "count": 96,
       "status": "ok"
     }
