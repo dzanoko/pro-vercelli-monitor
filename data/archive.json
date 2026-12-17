@@ -6077,72 +6077,132 @@
       "notification_time": 1797438822,
       "notified": true,
       "notification_status": "cache_confirmed"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CZ2-A#pv-089f2bfcddb39862": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-17T07:21:25.056748+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Primavera 2 · UNION BRESCIA – PRO VERCELLI · Mauro Gjini Vicenza (Luca Zanibelli Brescia) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "gmkxKVnrJwee",
+      "notification_time": 1797492197,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-ALC-A#pv-5cf54f86b323d7b4": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 17",
+      "first_seen": "2026-12-17T07:21:25.056748+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 17 · PRO VERCELLI 1892 SRL – CALCIO LECCO S.R.L. · Marc Cerise Aosta (Manuel Pollotti Biella) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "p4E53M7metr5",
+      "notification_time": 1797492197,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-GIC-A#pv-b866ab6edfeb5ede": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 15",
+      "first_seen": "2026-12-17T07:21:25.056748+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 15 · PRO VERCELLI – CALCIO LECCO S.R.L. · Nicola Falcone Torino (Sathya Angeli Biella) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "6sVFIPMtc6p0",
+      "notification_time": 1797492197,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/piemonte/des.asp?gare=1-0-GIC-A#pv-e814e75674a5b63e": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 15",
+      "first_seen": "2026-12-17T07:21:25.056748+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 1 · Under 15 · PRO VERCELLI – CALCIO LECCO S.R.L. · Nicola Falcone Torino (Sathya Angeli Biella) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "notification_attempts": 1,
+      "notification_id": "rJVX68eWgc3F",
+      "notification_time": 1797492197,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
-      "count": 8,
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
+      "count": 6,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T07:11:05.452091+00:00",
+      "last_check": "2026-12-17T07:21:25.056748+00:00",
       "count": 9,
       "status": "ok"
     }
