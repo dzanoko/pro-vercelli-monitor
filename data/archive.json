@@ -6082,67 +6082,67 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 8,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T00:51:09.220870+00:00",
+      "last_check": "2026-12-17T01:01:37.980716+00:00",
       "count": 9,
       "status": "ok"
     }
