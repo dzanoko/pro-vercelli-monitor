@@ -6406,7 +6406,9 @@
       "title": "Convocazione_SFT_23 novembre_Novarello",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_16-novembre_Novarello.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6434,7 +6436,9 @@
       "title": "Convocazione_SFT_09 novembre_Novarello",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Convocazione_SFT_9-novembre_Grugliasco.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6476,7 +6480,9 @@
       "title": "CFT_PIEMONTEVDA_NOVARELLO_25052026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CST_PIEMONTEVDA_LEINI_25052026.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6497,7 +6503,9 @@
       "title": "CFT_PIEMONTEVDA_NOVARELLO_18052026",
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
-      "relevance": "Pro Vercelli"
+      "relevance": "Pro Vercelli",
+      "preview": "Comunicazione ufficiale · riferimento alla Pro Vercelli",
+      "preview_version": 2
     },
     "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CST_PIEMONTEVDA_LEINI_18052026.pdf": {
       "source": "LND Convocazioni CFT",
@@ -6974,78 +6982,120 @@
       "first_seen": "2026-12-17T15:01:59.343609+00:00",
       "baseline": true,
       "relevance": "Pro Vercelli"
+    },
+    "https://files.figc.it/version/c:YTA4YTNmOGUtYmM4OC00:MWQ5OTdmMmEtYWRkYS00/327%20-%20Decadenza%20patteggiamento%20126%20CGS%20rif.%20CU%2092AA%20ASD%20FORTITUDO%20POMEZIA%201957.pdf": {
+      "source": "FIGC Federazione",
+      "title": "327 - Decadenza patteggiamento 126 CGS rif. CU 92AA ASD FORTITUDO POMEZIA 1957",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NjIyNGQwOGUtOTIwMy00:Zjk4Mjk2ZmItZGNlMy00/326%20-%20Decadenza%20patteggiamento%20126%20CGS%20rif.%20CU%20123AA%20SSD%20PAVIA%20CALCIO%201911.pdf": {
+      "source": "FIGC Federazione",
+      "title": "326 - Decadenza patteggiamento 126 CGS rif. CU 123AA SSD PAVIA CALCIO 1911",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZWM2Y2ViMTgtODAzMC00:ZjM4MDFjZWMtYzA0NS00/325%20-%20Decadenza%20patteggiamento%20126%20CGS%20rif.%20CU%20100AA%20USD%20PAOLANA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "325 - Decadenza patteggiamento 126 CGS rif. CU 100AA USD PAOLANA",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NDM0NTdiNGMtNzY2Ny00:MDg3NjViZjctZmE2MC00/324%20-%20Decadenza%20patteggiamento%20126%20CGS%20rif.%20CU%2099AA%20ASD%20LEOCON.pdf": {
+      "source": "FIGC Federazione",
+      "title": "324 - Decadenza patteggiamento 126 CGS rif. CU 99AA ASD LEOCON",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NzY3NGY1NGQtODdlZC00:ZTdjN2E3NWUtODMxNy00/Sez.%20Disciplinare%20Dispositivo%20n.%20110%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 110 del 17.12.2026",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZWFkMjg2ZjMtMzI3YS00:MjMyNDczOWQtMWQyZS00/Sez.%20Disciplinare%20Dispositivo%20n.%20109%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 109 del 17.12.2026",
+      "first_seen": "2026-12-17T15:11:20.891179+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 1,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "last_check": "2026-12-17T15:11:20.891179+00:00",
       "count": 96,
       "status": "ok"
     }
