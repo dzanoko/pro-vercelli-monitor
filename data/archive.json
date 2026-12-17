@@ -6151,72 +6151,96 @@
       "first_seen": "2026-12-17T10:41:25.690542+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._56_del_17.12.2026_-_B4Christmas_sui_campi_della_18a_giornata_Serie_BKT.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 56 - B4Christmas, un gol contro le dipendenze digitali",
+      "first_seen": "2026-12-17T14:41:07.757652+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.aia-figc.it/designazioni/#pv-1bfd6730eae0eb4896b16262": {
+      "source": "AIA",
+      "title": "Designazione AIA – Primavera 2",
+      "first_seen": "2026-12-17T14:41:07.757652+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 3 · Primavera 2 · 19/12/2026 · UNION BRESCIA – PRO VERCELLI · Mauro Gjini (Vicenza) [?]; Luca Zanibelli (Brescia) [?]; Riccardo Zebini (Rovigo) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "match_end": "2026-12-19",
+      "original_url": "https://www.aia-figc.it/designazioni/cand/des.asp?gare=91-0-CZ2-A",
+      "notification_attempts": 1,
+      "notification_id": "tgWkA57pvCyd",
+      "notification_time": 1797518587,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 290,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
-      "count": 6,
-      "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
+      "count": 1,
+      "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T13:21:32.056724+00:00",
+      "last_check": "2026-12-17T14:41:07.757652+00:00",
       "count": 9,
       "status": "ok"
     }
