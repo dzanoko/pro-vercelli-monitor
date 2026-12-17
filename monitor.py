@@ -12,6 +12,7 @@ SOURCES = {
  "FIGC SGS":"https://www.figc.it/it/giovani/norme/comunicati",
  "CR Lombardia":"https://www.crlombardia.it/comunicati?content_category_value_id=27&delegazioni%5B%5D=12",
  "LND Piemonte VDA":"https://piemontevda.lnd.it/comunicati-ufficiali-piemonte-valle-daosta-2026-2027/",
+ "LND Convocazioni CFT":"https://piemontevda.lnd.it/convocazioni-centri-federali-territoriali-25-26/",
  "LND Variazioni gare":"https://piemontevda.lnd.it/variazioni-gare/",
  "LND Vercelli":"https://piemontevda.lnd.it/comunicati-ufficiali-d-p-vercelli-2026-2027/",
  "AIA":"https://www.aia-figc.it/designazioni/",
