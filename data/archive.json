@@ -6273,73 +6273,780 @@
       "first_seen": "2026-12-17T14:51:16.159781+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NWRkMjlkODItYjdkNC00:MjJkM2JjYjYtYjZhMi00/Sez.%20Disciplinare%20Ordinanza%20n.%2030%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 30 del 17.12.2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MWE2YjY3ZDgtOWQwOC00:MDdhYjM5MDYtYWNhMC00/Sez.%20Disciplinare%20Ordinanza%20n.%2029%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 29 del 17.12.2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NjNlOGYzZWYtYzE4ZS00:NWUyZWRhZWEtYWExYS00/Sez.%20Disciplinare%20Ordinanza%20n.%2028%20del%2017.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 28 del 17.12.2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione-selezione-Ticino_22-Dicembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione selezione Ticino_22 Dicembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_21dicembre_Novarello-2.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_21dicembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_21-dicembre_Leini.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_21 dicembre_Leinì",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_21-dicembre_Moretta.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_21 dicembre_Moretta",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_14-dicembre_Moretta.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_14 dicembre_Moretta",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_14-dicembre_Leini.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_14 dicembre_Leinì",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/Convocazione_SFT_14-dicembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_14 dicembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/ESTRATTO_CONVOCAZIONI-15_dicembre_2026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI 15_dicembre_2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_07-dicembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_07 dicembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_30-novembre_.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_30 novembre_",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_30-novembre_Leini.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_30 novembre_Leinì",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_30-novembre_Grugliasco.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_30 novembre_Grugliasco",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/ESTRATTO_CONVOCAZIONI-1_dicembre_2026-002.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI 1_dicembre_2026 (002)",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli",
+      "preview": "Convocazioni · riferimento alla Pro Vercelli",
+      "preview_version": 2
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_23-novembre_Grugliasco.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_23 novembre_Grugliasco",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_23-novembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_23 novembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_16-novembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_16 novembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_16-novembre_Leini.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_16 novembre_Leinì",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/11/Convocazione_SFT_16-novembre_Grugliasco.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_16 novembre_Grugliasco",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Convocazione_SFT_09-novembre_Novarello.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_09 novembre_Novarello",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Convocazione_SFT_9-novembre_Grugliasco.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_9 novembre_Grugliasco",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Convocazione_SFT_9-novembre_Leini.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_9 novembre_Leinì",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/Convocazione_SFT_2-novembre.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_2 novembre",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/10/ESTRATTO_CONVOCAZIONI-3_novembre_2026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI 3_novembre_2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/Convocazione_SFT_26-ottobre.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_26 ottobre",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CFT_PIEMONTEVDA_NOVARELLO_25052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_25052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CST_PIEMONTEVDA_LEINI_25052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_25052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/SFT_PiemonteVDA_Chatillon_25052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Chatillon_25052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CFT_PIEMONTEVDA_NOVARELLO_18052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_18052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/CST_PIEMONTEVDA_LEINI_18052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_18052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/SFT_PiemonteVDA_Chatillon_18052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Chatillon_18052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/05/ESTRATTO_CONVOCAZIONI-SELEZIONE-TAURINENSE.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI SELEZIONE TAURINENSE",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CFT_PIEMONTEVDA_NOVARELLO_11052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_11052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_11052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_11052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/SFT_PiemonteVDA_Chatillon_11052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Chatillon_11052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CFT_PIEMONTEVDA_NOVARELLO_04052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_04052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_04052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_04052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/SFT_PiemonteVDA_Novese_04052026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Novese_04052026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CFT_PIEMONTEVDA_NOVARELLO_27042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_27042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_27042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_27042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/SFT_PiemonteVDA_Novese_27042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Novese_27042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/SFT_PiemonteVDA_Novese_20042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Novese_20042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CST_PIEMONTEVDA_LEINI_20042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_20042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/CFT_PIEMONTEVDA_NOVARELLO_20042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_20042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/04/ESTRATTO_CONVOCAZIONI-14_aprile_2026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI 14_aprile_2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CFT_PIEMONTEVDA_NOVARELLO_13042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_13042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CST_PIEMONTEVDA_LEINI_16042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_16042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/SFT_PiemonteVDA_Novese_13042026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Novese_13042026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CFT_PIEMONTEVDA_NOVARELLO_30032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_30032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CST_PIEMONTEVDA_LEINI_30032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_30032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/ESTRATTO_CONVOCAZIONI-24_MARZO_2026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "ESTRATTO_CONVOCAZIONI 24_MARZO_2026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CST_PIEMONTEVDA_LEINI_23032026-1.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_23032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CFT_PIEMONTEVDA_NOVARELLO_23032026-1.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_23032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/SFT_PiemonteVDA_Grugliasco_23032026-1.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVDA_Grugliasco_23032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CFT_PIEMONTEVDA_NOVARELLO_16032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_16032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/Convocazione-CFT-Trezzano-sul-Naviglio-16.03.26.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione CFT Trezzano sul Naviglio – 16.03.26",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/CST_PIEMONTEVDA_LEINI_16032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_16032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/SFT_PiemonteVda_Grugliasco_16032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_PiemonteVda_Grugliasco_16032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CFT_PIEMONTEVDA_NOVARELLO_09032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_09032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CST_PIEMONTEVDA_LEINI_09032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_09032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/03/SFT_Piemonte-VDA_Grugliasco_09032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "SFT_Piemonte VDA_Grugliasco_09032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CFT_PIEMONTEVDA_NOVARELLO_02032026-1.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_02032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/Convocazione_SFT_Grugliasco_02032026-1.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_Grugliasco_02032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CST_PIEMONTEVDA_LEINI_02032026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_02032026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CFT_PIEMONTEVDA_NOVARELLO.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/CST_PIEMONTEVDA_LEINI_23022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_23022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/02/Convocazione_SFT_Morevilla_23022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_SFT_Morevilla_23022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/Convocazioni-SFT-PiemonteVda_Morevilla_09022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazioni SFT – PiemonteVda_Morevilla_09022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CST_PIEMONTEVDA_LEINI_09022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_09022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CFT_PIEMONTEVDA_NOVARELLO_02022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_02022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CST_PIEMONTEVDA_LEINI_02022026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_02022026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/Convocazioni-SFT-PiemonteVda_25-26_Morevila.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazioni SFT – PiemonteVda_25-26_Morevila",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CFT_PIEMONTEVDA_NOVARELLO_26012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_26012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/Convocazione_CST_Leini_26012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_CST_Leini_26012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CFT_PIEMONTEVDA_NOVARELLO_19012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_19012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/01/CST_PIEMONTEVDA_LEINI_19012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_19012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CFT_PIEMONTEVDA_NOVARELLO_12012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_12012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CST_PIEMONTEVDA_LEINI_12012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_12012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CFT_PIEMONTEVDA_NOVARELLO_05012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_05012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CST_Convocazione_PIEMONTEVDA_05012026.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_Convocazione_PIEMONTEVDA_05012026",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CFT_PIEMONTEVDA_NOVARELLO_29122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_29122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/Convocazione_CST_Leini_29122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_CST_Leinì_29122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CST_PIEMONTEVDA_LEINI_22122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_22122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/12/CFT_PIEMONTEVDA_NOVARELLO_22_12_2025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_22_12_2025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CFT_PIEMONTEVDA_NOVARELLO_15122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_15122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CST_PIEMONTEVDA_LEINI_15122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_LEINI’_15122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CST_PIEMONTEVDA_Leini_01122025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_PIEMONTEVDA_Leinì_01122025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CFT_PIEMONTEVDA_NOVARELLO_01_12_2025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_01_12_2025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CFT_PIEMONTEVDA_NOVARELLO_24112025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTEVDA_NOVARELLO_24112025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CST_Convocazione_PIEMONTEVDA_24112025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CST_Convocazione_PIEMONTEVDA_24112025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/CFT_PIEMONTE_NOVARELLO_17_11_2025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_17_11_2025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/11/Convocazione_LEINI_CST_17112025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "Convocazione_LEINI_CST_17112025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/10/CFT_PIEMONTE_NOVARELLO_10112025CU.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_10112025CU",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/10/CFT_PIEMONTE_NOVARELLO_03_11_2025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_03_11_2025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/10/CFT_PIEMONTE_NOVARELLO_271025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_271025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/10/CFT_PIEMONTE_NOVARELLO_20102025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_20102025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2025/10/CFT_PIEMONTE_NOVARELLO_131025.pdf": {
+      "source": "LND Convocazioni CFT",
+      "title": "CFT_PIEMONTE_NOVARELLO_131025",
+      "first_seen": "2026-12-17T15:01:59.343609+00:00",
+      "baseline": true,
+      "relevance": "Pro Vercelli"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 1,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-17T14:51:16.159781+00:00",
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
       "count": 9,
+      "status": "ok"
+    },
+    "LND Convocazioni CFT": {
+      "initialized": true,
+      "last_check": "2026-12-17T15:01:59.343609+00:00",
+      "count": 96,
       "status": "ok"
     }
   }
