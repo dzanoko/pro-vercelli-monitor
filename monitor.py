@@ -363,7 +363,7 @@ def main():
             if d.get("baseline") or d.get("notified") or (d.get("relevance") != "Pro Vercelli" and d.get("source")!="Rappresentativa Lega Pro" and not (d.get("source")=="FIGC Federazione" and re.search(r"\bN[.\s]*O[.\s]*I[.\s]*F\b",d["title"]+" "+u,re.I))): continue
             if d.get("kind")=="designation":
                 from zoneinfo import ZoneInfo
-                if not d.get("match_end") or d["match_end"]<datetime.datetime.now(ZoneInfo("Europe/Rome")).date(): continue
+                if not d.get("match_end") or d["match_end"]<datetime.datetime.now(ZoneInfo("Europe/Rome")).date().isoformat(): continue
             try:
                 priority=d["relevance"]=="Pro Vercelli"
                 payload={"topic":topic,"title":("⚠️ PRO VERCELLI - arbitri donne" if d.get("kind")=="designation" and d.get("preview","").startswith("⚠️") else "PRO VERCELLI - designazione AIA" if d.get("kind")=="designation" else "PRO VERCELLI - nuovo comunicato") if priority and d.get("source")!="Rappresentativa Lega Pro" else "LEGA PRO - Rappresentativa" if d.get("source")=="Rappresentativa Lega Pro" else "Nuovo comunicato","priority":4 if priority else 3,"message":d["source"]+" - "+d["title"]+"\n"+d.get("preview",d["relevance"])+"\n"+d.get("original_url",u),"click":d.get("original_url",u)}
