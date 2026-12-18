@@ -7108,73 +7108,73 @@
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 1,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-18T06:01:36.237567+00:00",
+      "last_check": "2026-12-18T06:11:06.607553+00:00",
       "count": 96,
       "status": "ok"
     }
