@@ -7103,78 +7103,95 @@
       "notification_time": 1797524015,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://www.aia-figc.it/designazioni/#pv-132df6830885d24ef00a4f37": {
+      "source": "AIA",
+      "title": "Designazione AIA – Under 16",
+      "first_seen": "2026-12-18T07:21:15.763422+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "M: 0 | F: 0 | non verificati: 3 · Under 16 · 20/12/2026 · PRO VERCELLI – GIANA ERMINIO · Michele Pugliese (Torino) [?]; Marcello Getto (Ivrea) [?]; Daniele Amelio Roncon (Ivrea) [?]",
+      "preview_version": 2,
+      "kind": "designation",
+      "match_end": "2026-12-20",
+      "original_url": "https://www.aia-figc.it/designazioni/piemonte/des.asp?gare=1-0-CLA-A",
+      "notification_attempts": 1,
+      "notification_id": "CRORS1JolJT1",
+      "notification_time": 1797578595,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 65,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
-      "count": 1,
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
+      "count": 2,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-18T07:11:09.038085+00:00",
+      "last_check": "2026-12-18T07:21:15.763422+00:00",
       "count": 96,
       "status": "ok"
     }
