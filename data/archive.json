@@ -7148,78 +7148,92 @@
       "first_seen": "2026-12-18T15:21:10.287821+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://piemontevda.lnd.it/wp-content/uploads/2026/12/VARIAZIONI-RATIFICATE-IL-18-e-19-DICEMBRE-2026-1.pdf": {
+      "source": "LND Variazioni gare",
+      "title": "VARIAZIONI RATIFICATE IL 18 e 19 DICEMBRE 2026",
+      "first_seen": "2026-12-19T09:41:08.280953+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Variazioni o recuperi delle gare · riferimento alla Pro Vercelli",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "KCG85114Uocx",
+      "notification_time": 1797673374,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 301,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
-      "count": 65,
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
+      "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 2,
       "status": "ok"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-19T09:31:43.017552+00:00",
+      "last_check": "2026-12-19T09:41:08.280953+00:00",
       "count": 96,
       "status": "ok"
     }
