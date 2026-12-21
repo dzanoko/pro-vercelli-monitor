@@ -7246,78 +7246,85 @@
       "first_seen": "2026-12-20T12:21:21.412665+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YTI0YzUyYjktMTE1My00:ZWI3NDBkZTctNmQzOS00/328%20-%20ART%20126%20CGS%20-%20DE%20CRISTOFARO%20-%20SAVINO%20-%20F.M.R.%20%28Matr.%203172590%29%20-%20ASD%20UNION%20BARONIA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "328 - ART 126 CGS - DE CRISTOFARO - SAVINO - F.M.R. (Matr. 3172590) - ASD UNION BARONIA",
+      "first_seen": "2026-12-21T09:21:11.565844+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-21T09:11:18.122658+00:00",
+      "last_check": "2026-12-21T09:21:11.565844+00:00",
       "count": 96,
       "status": "ok"
     }
