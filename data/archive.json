@@ -7253,78 +7253,148 @@
       "first_seen": "2026-12-21T09:21:11.565844+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MzM0ZTBhMjEtZjRkMy00:MzI4MjZiYjEtNDE1ZC00/341%20-%20ART%20126%20CGS%20-%20MARCONE%20-%20USD%20PAOLANA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "341 - ART 126 CGS - MARCONE - USD PAOLANA",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NWZmNjA5OGUtYjg2Ni00:ZDM1ODc0ODQtOGZkZS00/340-%20ART%20126%20CGS%20-%20SCHRIEVERS%20-%20ASD%20GRUPPO%20CALCISTICO%20BOFFALORESE.pdf": {
+      "source": "FIGC Federazione",
+      "title": "340- ART 126 CGS - SCHRIEVERS - ASD GRUPPO CALCISTICO BOFFALORESE",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NTBjYTMyYWYtNmQzOS00:M2ExNjM4ZjUtOWQyMC00/339%20-%20ART%20126%20CGS%20-%20A.P.%20%28matr.%203302058%29%20-%20CARINI%20-%20BARRETTA%20-%20DE%20ROSA%20-%20ASD%20ELITE%20ACADEMY%20LODI%20FC.pdf": {
+      "source": "FIGC Federazione",
+      "title": "339 - ART 126 CGS - A.P. (matr. 3302058) - CARINI - BARRETTA - DE ROSA - ASD ELITE ACADEMY LODI FC",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZmQ0ZDdmZTItYTAyYS00:ZTkzYzA4ODctOTNjZS00/338%20-%20ART%20126%20CGS%20-%20FERRAMI%20-%20ASD%20ACCADEMY%20CALVAIRATE%201946.pdf": {
+      "source": "FIGC Federazione",
+      "title": "338 - ART 126 CGS - FERRAMI - ASD ACCADEMY CALVAIRATE 1946",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MGQwMmM2YTYtYzdkMS00:NDQ4YzkzNTYtOWUwMi00/337%20-%20ART%20126%20CGS%20-%20Vittorio%20MASSI%20-%20ROSSI%20-%20Fausto%20MASSI%20-%20US%20SAMBENEDETTESE%20SRL.pdf": {
+      "source": "FIGC Federazione",
+      "title": "337 - ART 126 CGS - Vittorio MASSI - ROSSI - Fausto MASSI - US SAMBENEDETTESE SRL",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MmY0ZWYwMDUtMmViZC00:OGI0ZTk0YTMtNmRlMy00/336%20-%20ART%20126%20CGS%20-%20BACCI%20-%20US%20GROSSETO%201912.pdf": {
+      "source": "FIGC Federazione",
+      "title": "336 - ART 126 CGS - BACCI - US GROSSETO 1912",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MDU1NWRiNGItMDMxOS00:NzY0NGE4ZTYtZDBmNS00/335%20-%20ART%20126%20CGS%20-%20GAUDINO%20PAONE.pdf": {
+      "source": "FIGC Federazione",
+      "title": "335 - ART 126 CGS - GAUDINO PAONE",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:Mzk0ZjVkNzUtZjJlNC00:ZDc0MWYyZDktYTc1Yy00/334%20-%20ART%20126%20CGS%20-%20DESINI%20-%20USD%20SENNORI.pdf": {
+      "source": "FIGC Federazione",
+      "title": "334 - ART 126 CGS - DESINI - USD SENNORI",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:OGUyYzg0NDMtODlhYy00:N2YyOWQ2OTAtZmQ2OS00/333%20-%20ART%20126%20CGS%20-%20VITALE%20-%20ASD%20OLIMPIA%202000.pdf": {
+      "source": "FIGC Federazione",
+      "title": "333 - ART 126 CGS - VITALE - ASD OLIMPIA 2000",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YmIzNDgzMmQtZDQwZC00:NDIwYzIzZjktOWYwYi00/332%20-%20ART%20126%20CGS%20-%20SCARPA%20-%20SORRENTO%20CALCIO%201945.pdf": {
+      "source": "FIGC Federazione",
+      "title": "332 - ART 126 CGS - SCARPA - SORRENTO CALCIO 1945",
+      "first_seen": "2026-12-21T09:31:57.618646+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-21T09:21:11.565844+00:00",
+      "last_check": "2026-12-21T09:31:57.618646+00:00",
       "count": 96,
       "status": "ok"
     }
