@@ -7333,78 +7333,99 @@
       "preview": "L'iniziativa ha avuto luogo nel prepartita",
       "preview_version": 2,
       "kind": "news"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.85__Giudce_sportivo_13a_giornata_Primavera_2.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.85_ Giudice sportivo 13a giornata Primavera 2",
+      "first_seen": "2026-12-22T11:31:31.799098+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "Giudice sportivo: provvedimenti e risultati · Brescia – Pro Vercelli 0-1",
+      "preview_version": 2,
+      "notification_attempts": 1,
+      "notification_id": "RZ9gzLlNeVpT",
+      "notification_time": 1797939208,
+      "notified": true,
+      "notification_status": "accepted"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.U._LNPB_n.84_Giudice_sportivo_17a_giornata_Serie_BKT.pdf": {
+      "source": "Lega B",
+      "title": "C.U. LNPB n.84_Giudice sportivo 18a giornata Serie BKT",
+      "first_seen": "2026-12-22T11:31:31.799098+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 13,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 20,
-      "status": "403 Client Error: Forbidden for url: https://www.legab.it/documentazione"
+      "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 10,
-      "status": "403 Client Error: Forbidden for url: https://www.figc.it/it/giovani/norme/comunicati"
+      "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 10,
-      "status": "403 Client Error: Forbidden for url: https://www.figc.it/it/federazione/comunicati-ufficiali"
+      "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 9,
-      "status": "403 Client Error: Forbidden for url: https://www.figc.it/it/federazione/giustizia-sportiva/provvedimenti/tribunale-federale-nazionale"
+      "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-22T11:21:20.515213+00:00",
+      "last_check": "2026-12-22T11:31:31.799098+00:00",
       "count": 96,
       "status": "ok"
     }
