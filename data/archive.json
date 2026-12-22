@@ -7385,78 +7385,106 @@
       "first_seen": "2026-12-22T15:11:22.116052+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:Yjk2MmE1YTMtMmQ1NC00:N2QwZDAyNjktZTM2NS00/Sez.%20Disciplinare%20Ordinanza%20n.%2032%20del%2022.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 32 del 22.12.2026",
+      "first_seen": "2026-12-22T15:21:12.036915+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MTRiMmNkNDYtNjQ5Mi00:ODFiZTJkNWYtMjMwOC00/Sez.%20Disciplinare%20Ordinanza%20n.%2031%20del%2022.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Ordinanza n. 31 del 22.12.2026",
+      "first_seen": "2026-12-22T15:21:12.036915+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZDk4NTE1ODMtMDQ5OS00:OTQ2MTM5NDUtODIxNC00/Sez.%20Disciplinare%20Dispositivo%20n.%20114%20del%2022.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 114 del 22.12.2026",
+      "first_seen": "2026-12-22T15:21:12.036915+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZjdkYmQ3ZjYtOWM2Yi00:ZTQwODcwNzctNjFkMS00/Sez.%20Disciplinare%20Dispositivo%20n.%20113%20del%2022.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Disciplinare Dispositivo n. 113 del 22.12.2026",
+      "first_seen": "2026-12-22T15:21:12.036915+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-22T15:11:22.116052+00:00",
+      "last_check": "2026-12-22T15:21:12.036915+00:00",
       "count": 96,
       "status": "ok"
     }
