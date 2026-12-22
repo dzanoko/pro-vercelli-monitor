@@ -7413,78 +7413,85 @@
       "first_seen": "2026-12-22T15:21:12.036915+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MDM4NWQyMjgtNDlmMy00:M2ZkOTNiYjAtY2ZjNy00/Sez.%20Tesseramenti%20Decisione%20n.%207%20del%2022.12.2026.pdf": {
+      "source": "FIGC TFN",
+      "title": "Sez. Tesseramenti Decisione n. 7 del 22.12.2026",
+      "first_seen": "2026-12-22T15:42:42.441804+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-22T15:21:12.036915+00:00",
+      "last_check": "2026-12-22T15:42:42.441804+00:00",
       "count": 96,
       "status": "ok"
     }
