@@ -7420,78 +7420,85 @@
       "first_seen": "2026-12-22T15:42:42.441804+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://d5rzfs5ck83rq.cloudfront.net/legab.it/documenti/2026-27/C.S._LNPB_n._59_del_22.12.2026_-_B4Christmas_raccolti_28.000_euro.pdf": {
+      "source": "Lega B",
+      "title": "C.S. LNPB n. 59 - B4Christmas, raccolti 28.000 euro",
+      "first_seen": "2026-12-22T18:01:44.516095+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 303,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-22T17:51:42.293098+00:00",
+      "last_check": "2026-12-22T18:01:44.516095+00:00",
       "count": 96,
       "status": "ok"
     }
