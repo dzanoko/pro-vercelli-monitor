@@ -7560,78 +7560,120 @@
       "first_seen": "2026-12-23T16:02:16.434945+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ODU5ZmM0ZDgtYWUwYS00:ODRjNDM0OGQtNjA1ZS00/350%20-%20ART%20126%20CGS%20-%20GARDOSI%20-%20FANTONI%20-%20ASD%20ATLETICO%20SPM%20CALCIO.pdf": {
+      "source": "FIGC Federazione",
+      "title": "350 - ART 126 CGS - GARDOSI - FANTONI - ASD ATLETICO SPM CALCIO",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YjNhMTE1ZjMtY2M2Ni00:OWY3MjZkMWEtMmRiZi00/349%20%20-%20ART%20126%20CGS%20-%20FREDA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "349  - ART 126 CGS - FREDA",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NWM1YzA3YzYtZDQ2MS00:NDQ5ZWQ4NTQtNDZiZS00/348%20%20-%20ART%20126%20CGS%20-%20ZANAGA%20-%20POLISPORTIVA%20MOLINELLO%20ASD.pdf": {
+      "source": "FIGC Federazione",
+      "title": "348  - ART 126 CGS - ZANAGA - POLISPORTIVA MOLINELLO ASD",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NWUyZjM4MDgtZWNmOC00:M2UyYzEwOTktYmQ4NS00/347%20%20-%20ART%20126%20CGS%20-%20CACCIALUPI%20-%20ASD%20CHISOLA%20CALCIO.pdf": {
+      "source": "FIGC Federazione",
+      "title": "347  - ART 126 CGS - CACCIALUPI - ASD CHISOLA CALCIO",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YWVkYjRhZDMtMWRlMy00:ZGQ5OThhYTAtNmUxMy00/346%20%20-%20ART%20126%20CGS%20-%20BEVILACQUA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "346  - ART 126 CGS - BEVILACQUA",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YjdhZGY4MzEtZjRkZS00:NzA0OTBkOGYtNmUxYS00/345%20%20-%20ART%20126%20CGS%20-%20BAZZI%20-%20BALDINI%20-%20SANDRI%20-%20ASD%20SIEPELUNGA%20BELLARIA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "345  - ART 126 CGS - BAZZI - BALDINI - SANDRI - ASD SIEPELUNGA BELLARIA",
+      "first_seen": "2026-12-23T16:11:29.685016+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 310,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-23T16:02:16.434945+00:00",
+      "last_check": "2026-12-23T16:11:29.685016+00:00",
       "count": 96,
       "status": "ok"
     }
