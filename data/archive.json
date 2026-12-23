@@ -7539,78 +7539,99 @@
       "first_seen": "2026-12-23T15:21:28.304781+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:MTFiMzNiMDktZmUzMS00:YTQ3ZjdjZGEtMDNmNy00/344%20%20-%20ART%20126%20CGS%20-%20TEGLIA%20-%20VASELLI%20-%20FAENZI%20-%20FREGOLI%20-%20ASD%20ATLETICO%20MAREMMA.pdf": {
+      "source": "FIGC Federazione",
+      "title": "344  - ART 126 CGS - TEGLIA - VASELLI - FAENZI - FREGOLI - ASD ATLETICO MAREMMA",
+      "first_seen": "2026-12-23T16:02:16.434945+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NzkwZjU2ODUtM2JhOS00:YTQ1ZjIxN2MtYjViMC00/343%20%20-%20ART%20126%20CGS%20-%20COMI%20-%20ASD%20POLISPORTIVA%20MARTIUS.pdf": {
+      "source": "FIGC Federazione",
+      "title": "343  - ART 126 CGS - COMI - ASD POLISPORTIVA MARTIUS",
+      "first_seen": "2026-12-23T16:02:16.434945+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NTk2MDM4YzItZTlmMS00:M2IzYTJjYTEtMzhmOS00/342%20%20-%20ART%20126%20CGS%20-%20PUNTIROLI%20-%20PIRAZZINI.pdf": {
+      "source": "FIGC Federazione",
+      "title": "342  - ART 126 CGS - PUNTIROLI - PIRAZZINI",
+      "first_seen": "2026-12-23T16:02:16.434945+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 310,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-23T15:51:20.515562+00:00",
+      "last_check": "2026-12-23T16:02:16.434945+00:00",
       "count": 96,
       "status": "ok"
     }
