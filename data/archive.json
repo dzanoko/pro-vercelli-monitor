@@ -7626,78 +7626,92 @@
       "preview": "Gli auguri della Lega Pro",
       "preview_version": 2,
       "kind": "news"
+    },
+    "https://files.figc.it/version/c:MjZkN2FmMzYtYTcyZC00:NGU1OTQwZGMtOGFiYS00/CU_N_43_SGS_U15_Femminile_Play%20Off.pdf": {
+      "source": "FIGC SGS",
+      "title": "CU_N_43_SGS_U15_Femminile_Play Off",
+      "first_seen": "2026-12-24T15:31:28.990973+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:ZTU3ZjI5NjUtYWFjNC00:ODNiOWFjMWMtZjVhNC00/CU_N_42_SGS_U17_Femminile_Play%20Off.pdf": {
+      "source": "FIGC SGS",
+      "title": "CU_N_42_SGS_U17_Femminile_Play Off",
+      "first_seen": "2026-12-24T15:31:28.990973+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 311,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-24T15:21:35.566680+00:00",
+      "last_check": "2026-12-24T15:31:28.990973+00:00",
       "count": 96,
       "status": "ok"
     }
