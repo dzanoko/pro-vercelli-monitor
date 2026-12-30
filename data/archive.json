@@ -7703,78 +7703,93 @@
       "first_seen": "2026-12-29T11:01:45.571809+00:00",
       "baseline": false,
       "relevance": "nessun riferimento rilevato"
+    },
+    "https://www.seriec.com/news-detail/design-1a-giornata-ritorno-seriec2627": {
+      "source": "Serie C",
+      "title": "DESIGNAZIONI ARBITRALI 1^ GIORNATA RITORNO SERIE C SKY WIFI",
+      "first_seen": "2026-12-30T15:41:15.530191+00:00",
+      "baseline": false,
+      "relevance": "Pro Vercelli",
+      "preview": "DESENZANO - PRO VERCELLI",
+      "preview_version": 2,
+      "kind": "news",
+      "notification_attempts": 1,
+      "notification_id": "uyTVLzDHhAgP",
+      "notification_time": 1798645376,
+      "notified": true,
+      "notification_status": "accepted"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 10,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 311,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-30T15:31:36.563141+00:00",
+      "last_check": "2026-12-30T15:41:15.530191+00:00",
       "count": 96,
       "status": "ok"
     }
