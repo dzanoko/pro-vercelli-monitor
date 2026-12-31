@@ -7739,78 +7739,99 @@
       "notification_time": 1798717978,
       "notified": true,
       "notification_status": "accepted"
+    },
+    "https://files.figc.it/version/c:YmRiOTg5YzctNGFlNS00:Njg2ODhjN2YtYjViYy00/C.U.%20n.%2045%20SGS%20-%20Torneo%20Calcio%2B%20Selezioni%20U15%20F_Regolamento%20Fase%20Preliminare_2027.pdf": {
+      "source": "FIGC SGS",
+      "title": "C.U. n. 45 SGS - Torneo Calcio+ Selezioni U15 F_Regolamento Fase Preliminare_2027",
+      "first_seen": "2026-12-31T12:11:20.296759+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:YWU1Mjk4YWMtOTg2MS00:M2U5YzQ4MzUtMDFhYi00/Calendario%20Gare%20Fase%20Preliminare%20Torneo%20Selezioni%20Territoriali.pdf": {
+      "source": "FIGC SGS",
+      "title": "Calendario Gare Fase Preliminare Torneo Selezioni Territoriali",
+      "first_seen": "2026-12-31T12:11:20.296759+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
+    },
+    "https://files.figc.it/version/c:NDQyZmJjMTktNGIwNi00:OTA1NDIyM2QtYTlhZi00/Regolamento%20Fair%20Play%20SGS.pdf": {
+      "source": "FIGC SGS",
+      "title": "Regolamento Fair Play SGS",
+      "first_seen": "2026-12-31T12:11:20.296759+00:00",
+      "baseline": false,
+      "relevance": "nessun riferimento rilevato"
     }
   },
   "sources": {
     "Serie C": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 14,
       "status": "ok"
     },
     "Lega B": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 20,
       "status": "ok"
     },
     "FIGC SGS": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
-      "count": 10,
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
+      "count": 12,
       "status": "ok"
     },
     "CR Lombardia": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 19,
       "status": "ok"
     },
     "LND Vercelli": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 224,
       "status": "ok"
     },
     "LND Piemonte VDA": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 311,
       "status": "ok"
     },
     "LND Variazioni gare": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 66,
       "status": "ok"
     },
     "AIA": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 1,
       "status": "AIA: nessuna designazione Pro Vercelli verificata; controllare struttura e disponibilità"
     },
     "Rappresentativa Lega Pro": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC Federazione": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 10,
       "status": "ok"
     },
     "FIGC TFN": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 9,
       "status": "ok"
     },
     "LND Convocazioni CFT": {
       "initialized": true,
-      "last_check": "2026-12-31T12:01:56.485328+00:00",
+      "last_check": "2026-12-31T12:11:20.296759+00:00",
       "count": 96,
       "status": "ok"
     }
